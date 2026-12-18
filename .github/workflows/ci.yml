@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests y tipos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - run: npm ci
+        working-directory: video
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run validar
+
+  blender:
+    name: Modelos de Blender al día
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv venv -p 3.13 .venv-blender && uv pip install -p .venv-blender/bin/python bpy==5.3.1
+      - run: npm run test:blender
+
+  render:
+    name: Render de un fotograma
+    runs-on: ubuntu-latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci
+        working-directory: video
+      - run: npx remotion browser ensure
+        working-directory: video
+      - run: npm run preparar -- episodios/tumadre-001-has-comido --sin-voz
+      - run: npm run render -- tumadre-001-has-comido --still=144
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fotograma
+          path: out/*.png

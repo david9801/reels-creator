@@ -3,7 +3,8 @@ import {useThree} from '@react-three/fiber';
 import {useGLTF} from '@react-three/drei';
 import {staticFile} from 'remotion';
 import * as THREE from 'three';
-import {ActorEscena, Episodio, PropEscena} from './tipos';
+import {Episodio, PropEscena} from './tipos';
+import {aperturaBoca, indiceLinea, Tramo, tramoEscena, tramosActor} from './logica';
 
 const PERSONAJES = ['madre', 'hijo'];
 const DECORADOS = ['piso', 'cocina'];
@@ -61,28 +62,6 @@ function useRigs(): Record<string, Rig> {
   }, gltfs); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
-type Tramo = {inicio: number; clip: string};
-
-// Tramos de clip de un actor dentro de la escena actual, para mezclar al cambiar.
-function tramos(ep: Episodio, a: ActorEscena, i0: number, i1: number, ini: number): Tramo[] {
-  const ls = ep.lineas.slice(i0, i1 + 1);
-  const clipEn = (tt: number) => {
-    if (a.entra && tt < ini + a.entra.seg) return a.entra.clip;
-    const l = [...ls].reverse().find((x) => tt >= x.inicio);
-    if (l && l.quien === a.id && tt <= l.fin + 0.15) return a.clipHabla ?? a.clip;
-    return a.clip;
-  };
-  const puntos = [ini, ...(a.entra ? [ini + a.entra.seg] : []), ...ls.flatMap((l) => [l.inicio, l.fin + 0.15])]
-    .filter((x) => x >= ini)
-    .sort((x, y) => x - y);
-  const out: Tramo[] = [];
-  for (const p of puntos) {
-    const c = clipEn(p + 1e-4);
-    if (!out.length || out[out.length - 1].clip !== c) out.push({inicio: p, clip: c});
-  }
-  return out;
-}
-
 function posar(rig: Rig, ts: Tramo[], t: number) {
   let k = 0;
   ts.forEach((x, i) => {
@@ -105,12 +84,7 @@ function posar(rig: Rig, ts: Tramo[], t: number) {
 }
 
 function bocaYojos(rig: Rig, ep: Episodio, id: string, t: number, semilla: number) {
-  let abre = 0;
-  const l = ep.lineas.find((x) => x.quien === id && t >= x.inicio && t <= x.fin);
-  if (l) {
-    const p = l.palabras.find((w) => t >= w.inicio && t <= w.fin);
-    if (p) abre = 0.25 + 0.75 * Math.abs(Math.sin((t - p.inicio) * 15));
-  }
+  const abre = aperturaBoca(ep, id, t);
   if (rig.boca?.morphTargetInfluences) rig.boca.morphTargetInfluences[0] = abre;
   const ciclo = (t + semilla) % 3.4;
   const k = ciclo < 0.12 ? 0.12 : 1;
@@ -138,18 +112,11 @@ export const Escena3D: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
   useMemo(() => decorados.forEach((d) => sombras(d.scene)), [decorados]);
 
   // línea y escena actuales
-  let idx = 0;
-  ep.lineas.forEach((l, i) => {
-    if (t >= l.inicio - 0.12) idx = i;
-  });
+  const idx = indiceLinea(ep, t);
   const linea = ep.lineas[idx];
   const nombreEsc = linea.escena;
   const esc = ep.escenas[nombreEsc];
-  let i0 = idx;
-  while (i0 > 0 && ep.lineas[i0 - 1].escena === nombreEsc) i0--;
-  let i1 = idx;
-  while (i1 < ep.lineas.length - 1 && ep.lineas[i1 + 1].escena === nombreEsc) i1++;
-  const ini = i0 === 0 ? 0 : ep.lineas[i0].inicio - 0.12;
+  const {i0, i1, inicio: ini} = tramoEscena(ep, idx);
   const tEsc = t - ini;
 
   // ---- actores
@@ -169,7 +136,7 @@ export const Escena3D: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
     }
     rig.root.position.set(x, a.pos[1], z);
     rig.root.rotation.set(0, giro, 0);
-    posar(rig, tramos(ep, a, i0, i1, ini), t);
+    posar(rig, tramosActor(ep, a, i0, i1, ini), t);
     bocaYojos(rig, ep, a.id, t, n * 1.7);
     rig.root.updateMatrixWorld(true);
     return {a, rig};

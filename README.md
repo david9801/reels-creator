@@ -10,36 +10,23 @@ narración en segunda persona, escalada de tres y remate.
 | `blender/` | Scripts de Blender (como módulo `bpy`) que construyen personajes con rig y clips, decorados y atrezo, y los exportan a GLB |
 | `video/` | Proyecto Remotion + React Three Fiber que monta cada episodio (escena 3D, subtítulos palabra a palabra, banner rojo) |
 | `episodios/<id>/guion.json` | Guion de cada episodio: reparto, escenas, líneas con palabra clave, plano y rótulo |
-| `scripts/preparar.mjs` | Genera la voz con ElevenLabs (con tiempos por carácter) y escribe `video/public/ep/<id>/episodio.json` |
-| `scripts/voces.mjs` | Buscar y probar voces de ElevenLabs |
+| `scripts/` | Validar guiones, generar la voz con ElevenLabs y montar la línea de tiempo (`video/public/ep/<id>/episodio.json`) |
+| `tests/`, `video/tests/` | Tests (`npm test`, `npm run test:blender`) |
 | `config/voces.json` | Voz fija por cuenta y personaje |
 
 ## Uso
 
 ```bash
-# una vez
-uv venv -p 3.13 .venv-blender && uv pip install -p .venv-blender/bin/python bpy==5.3.1
-(cd video && npm ci && NODE_USE_ENV_PROXY=1 npx remotion browser ensure)
-
-# modelos (solo cuando cambian)
-.venv-blender/bin/python blender/characters.py video/public/models
-.venv-blender/bin/python blender/sets.py video/public/models
-
-# episodio
-node scripts/preparar.mjs episodios/tumadre-001-has-comido          # con voz (necesita clave)
-node scripts/preparar.mjs episodios/tumadre-001-has-comido --sin-voz # tiempos estimados
-cd video && npx remotion render src/index.ts Episodio ../out/<id>.mp4 --props='{"ep":"<id>"}' --concurrency=4
+cd video && npm ci && cd ..
+cp .env.example .env          # claves; .env nunca se sube
+npm run validar               # revisa los guiones
+npm run preparar -- episodios/tumadre-001-has-comido   # voz + tiempos (añade --sin-voz para probar)
+npm run render -- tumadre-001-has-comido               # out/tumadre-001-has-comido.mp4
+npm test                      # tests
 ```
 
-## Formato del guion
-
-Cada línea: `quien` (narrador, madre, hijo), `texto`, `clave` (palabra en caja roja), `escena`, `plano`
-(`general`, el id de un actor para primer plano, o `nota`) y opcionalmente `rotulo` (banner rojo superior).
-Cada escena: `decorado` (piso, cocina), `luz`, `actores` con posición, giro y clips (`clip` en reposo,
-`clipHabla` cuando habla, `entra` para entrar caminando) y `props` (en el suelo, cayendo, o en la mano de un actor).
-
-Clips disponibles: idle, talk, talk_both, point, hands_hips, shrug, phone, sit, sit_phone, sit_talk, sit_eat,
-walk, walk_carry, carry, facepalm, arms_crossed.
+La guía completa (puesta en marcha, formato del guion, mapa del código y tests) está en [AGENTS.md](AGENTS.md),
+pensada tanto para personas como para agentes de IA.
 
 ## Publicación
 
