@@ -16,7 +16,7 @@ contenido ni sus personajes. Esta guía vale para cualquier agente (Claude Code,
 
 ## Puesta en marcha
 
-Requisitos: Node 22.18 o superior, ffmpeg, y Python 3.13 con `uv` (solo para regenerar modelos).
+Requisitos: Node 22.21 o superior, ffmpeg, y Python 3.13 con `uv` (solo para regenerar modelos).
 
 ```bash
 cd video && npm ci && cd ..
@@ -27,6 +27,7 @@ uv venv -p 3.13 .venv-blender && uv pip install -p .venv-blender/bin/python bpy=
 ```
 
 `NODE_USE_ENV_PROXY=1` solo hace falta detrás de un proxy HTTP (por ejemplo, en los contenedores de Claude).
+Los scripts de npm que llaman a APIs (`preparar`, `voces`, `subir`) ya usan `--use-env-proxy`.
 
 ## Hacer un episodio
 
@@ -42,6 +43,7 @@ El render es por software (`gl: swangle`), sin GPU. `out/<id>.json` guarda cuán
 
 ```bash
 npm run subir -- --prueba                          # sube, descarga por la URL pública y borra un archivo pequeño
+# necesita R2_ACCOUNT_ID, R2_BUCKET y R2_PUBLIC_URL (en el entorno o en .env)
 npm run subir -- out/<id>.mp4                      # sube el vídeo a R2 y muestra su URL pública
 ```
 

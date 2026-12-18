@@ -4,18 +4,18 @@
   "type": "module",
   "description": "Agente de Reels 3D diarios: guion, voz, montaje con Remotion + React Three Fiber",
   "engines": {
-    "node": ">=22.18"
+    "node": ">=22.21"
   },
   "scripts": {
     "test": "node --test \"tests/*.test.mjs\" \"video/tests/*.test.ts\"",
     "test:blender": ".venv-blender/bin/python -m unittest discover -s tests -p 'test_*.py' -v",
     "typecheck": "cd video && npx tsc --noEmit",
     "validar": "node scripts/validar.mjs",
-    "preparar": "node --env-file-if-exists=.env scripts/preparar.mjs",
-    "voces": "node --env-file-if-exists=.env scripts/voces.mjs",
+    "preparar": "node --use-env-proxy --no-warnings=UNDICI-EHPA --env-file-if-exists=.env scripts/preparar.mjs",
+    "voces": "node --use-env-proxy --no-warnings=UNDICI-EHPA --env-file-if-exists=.env scripts/voces.mjs",
     "modelos": ".venv-blender/bin/python blender/characters.py video/public/models && .venv-blender/bin/python blender/sets.py video/public/models",
     "render": "cd video && node tools/render.mjs",
     "poses": "cd video && node tools/poses.mjs",
-    "subir": "node --env-file-if-exists=.env scripts/subir.mjs"
+    "subir": "node --use-env-proxy --no-warnings=UNDICI-EHPA --env-file-if-exists=.env scripts/subir.mjs"
   }
 }
