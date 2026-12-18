@@ -1,35 +1,12 @@
 import React from 'react';
-import {Episodio, Palabra} from './tipos';
+import {Episodio} from './tipos';
+import {bloqueVisible, textoSubtitulo} from './logica';
 import {fuente} from './fuente';
 
-// Agrupa las palabras de una línea en bloques de hasta 3, cortando tras puntuación.
-function bloques(ps: Palabra[]): Palabra[][] {
-  const out: Palabra[][] = [];
-  let cur: Palabra[] = [];
-  for (const p of ps) {
-    cur.push(p);
-    if (cur.length >= 3 || /[.,?!»:]$/.test(p.texto)) {
-      out.push(cur);
-      cur = [];
-    }
-  }
-  if (cur.length) out.push(cur);
-  return out;
-}
-
-const limpiar = (s: string) => s.replace(/[«»]/g, '').replace(/[.,:]$/, '').toUpperCase();
-
 export const Subtitulos: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
-  const idx = ep.lineas.findIndex((l, i) => t >= l.inicio && t < (ep.lineas[i + 1]?.inicio ?? l.fin + 0.6) && t < l.fin + 0.6);
-  if (idx < 0) return null;
-  const linea = ep.lineas[idx];
-  const bs = bloques(linea.palabras);
-  // bloque de la última palabra que ya ha empezado
-  let b = 0;
-  bs.forEach((blk, i) => {
-    if (t >= blk[0].inicio) b = i;
-  });
-  const blk = bs[b];
+  const vis = bloqueVisible(ep, t);
+  if (!vis) return null;
+  const blk = vis.palabras;
   return (
     <div
       style={{
@@ -51,14 +28,14 @@ export const Subtitulos: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
               ...base, color: '#fff', background: '#e3262b', padding: '4px 22px 8px', borderRadius: 14,
               transform: `scale(${pop}) rotate(-2.5deg)`, boxShadow: '0 8px 0 rgba(0,0,0,.35)',
               textShadow: '0 3px 0 rgba(0,0,0,.25)',
-            }}>{limpiar(p.texto)}</span>
+            }}>{textoSubtitulo(p.texto)}</span>
           );
         }
         return (
           <span key={i} style={{
             ...base, color: '#fff', WebkitTextStroke: '14px #111', paintOrder: 'stroke fill',
             textShadow: '0 8px 0 rgba(0,0,0,.35)',
-          }}>{limpiar(p.texto)}</span>
+          }}>{textoSubtitulo(p.texto)}</span>
         );
       })}
     </div>

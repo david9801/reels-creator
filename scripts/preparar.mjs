@@ -1,33 +1,39 @@
 #!/usr/bin/env node
-// Prepara un episodio para render: genera la voz de cada línea con ElevenLabs (con tiempos por carácter),
-// calcula los tiempos de cada palabra y escribe video/public/ep/<id>/episodio.json + audio/*.mp3.
+// Prepara un episodio para render: valida el guion, genera la voz de cada línea con ElevenLabs
+// (con tiempos por carácter) y escribe video/public/ep/<id>/episodio.json + audio/*.mp3.
 //
-// Uso: node scripts/preparar.mjs episodios/<id> [--sin-voz]
+// Uso: npm run preparar -- episodios/<id> [--sin-voz]
 //   --sin-voz: no llama a ElevenLabs; estima los tiempos (solo para probar el montaje).
-// Clave: variable ELEVENLABS_API_KEY, o un secreto de red que inyecte la cabecera xi-api-key.
+// Clave: ELEVENLABS_API_KEY en .env (ver .env.example) o un secreto de red que inyecte la cabecera xi-api-key.
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {estimar, limpiar, montarLineas, palabrasDesdeAlineacion} from './lib/tiempos.mjs';
+import {validarGuion} from './lib/validar.mjs';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dir = process.argv[2];
 const sinVoz = process.argv.includes('--sin-voz');
-if (!dir) throw new Error('Uso: node scripts/preparar.mjs episodios/<id> [--sin-voz]');
+if (!dir || dir.startsWith('--')) {
+  console.error('Uso: npm run preparar -- episodios/<id> [--sin-voz]');
+  process.exit(2);
+}
 
 const guion = JSON.parse(fs.readFileSync(path.join(dir, 'guion.json'), 'utf8'));
+const errores = validarGuion(guion, path.join(ROOT, 'video', 'public', 'models'));
+if (errores.length) {
+  console.error(`El guion tiene ${errores.length} errores:\n- ${errores.join('\n- ')}`);
+  process.exit(1);
+}
 const voces = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'voces.json'), 'utf8'));
 const cuenta = voces[guion.cuenta];
 const out = path.join(ROOT, 'video', 'public', 'ep', guion.id);
 fs.mkdirSync(path.join(out, 'audio'), {recursive: true});
 
-const PAUSA = 0.28; // silencio entre líneas
-const PAUSA_ESCENA = 0.5; // extra al cambiar de rótulo
-const INICIO = 0.35;
-
-const limpiar = (t) => t.replace(/[«»]/g, '');
-
 async function tts(linea, idx, prev, next) {
   const voz = cuenta[guion.reparto[linea.quien].voz];
+  if (!voz?.id || voz.id === 'PENDIENTE') throw new Error(`Falta el id de voz de "${linea.quien}" en config/voces.json`);
   const body = {
     text: limpiar(linea.texto),
     model_id: voz.modelo ?? cuenta.modelo,
@@ -43,9 +49,9 @@ async function tts(linea, idx, prev, next) {
     const r = await fetch(url, {method: 'POST', headers, body: JSON.stringify(body)});
     if (r.ok) {
       const j = await r.json();
-      const archivo = `audio/${String(idx).padStart(2, '0')}-${linea.quien}.mp3`;
-      fs.writeFileSync(path.join(out, archivo), Buffer.from(j.audio_base64, 'base64'));
-      return {archivo, alineacion: j.normalized_alignment ?? j.alignment};
+      const audio = `audio/${String(idx).padStart(2, '0')}-${linea.quien}.mp3`;
+      fs.writeFileSync(path.join(out, audio), Buffer.from(j.audio_base64, 'base64'));
+      return {audio, alineacion: j.normalized_alignment ?? j.alignment};
     }
     const txt = await r.text();
     if (r.status === 429 || r.status >= 500) {
@@ -57,83 +63,23 @@ async function tts(linea, idx, prev, next) {
   throw new Error('ElevenLabs: demasiados reintentos');
 }
 
-function duracionAudio(f) {
-  const s = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString();
-  return parseFloat(s);
-}
+const duracionAudio = (f) =>
+  parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 
-// Palabras de la línea con sus tiempos relativos a partir de la alineación por carácter.
-function palabrasDesdeAlineacion(texto, al) {
-  const chars = al.characters;
-  const ini = al.character_start_times_seconds;
-  const fin = al.character_end_times_seconds;
-  const limpio = limpiar(texto);
-  // emparejamos el texto limpio con la alineación carácter a carácter (ElevenLabs devuelve el mismo texto)
-  const words = [];
-  let cur = null;
-  for (let i = 0; i < chars.length; i++) {
-    const c = chars[i];
-    if (/\s/.test(c)) {
-      if (cur) words.push(cur);
-      cur = null;
-      continue;
-    }
-    if (!cur) cur = {texto: '', inicio: ini[i], fin: fin[i]};
-    cur.texto += c;
-    cur.fin = fin[i];
-  }
-  if (cur) words.push(cur);
-  // si el recuento no cuadra con el texto original, usamos las palabras del texto con los tiempos repartidos
-  const orig = texto.split(/\s+/);
-  if (words.length === orig.length) return words.map((w, i) => ({...w, texto: orig[i]}));
-  console.warn('Aviso: alineación no cuadra en', JSON.stringify(limpio));
-  const t0 = words[0]?.inicio ?? 0;
-  const t1 = words[words.length - 1]?.fin ?? orig.length * 0.33;
-  return orig.map((w, i) => ({texto: w, inicio: t0 + ((t1 - t0) * i) / orig.length, fin: t0 + ((t1 - t0) * (i + 1)) / orig.length}));
-}
-
-function estimar(texto) {
-  let t = 0;
-  return texto.split(/\s+/).map((w) => {
-    const sil = Math.max(1, (w.match(/[aeiouáéíóúü]+/gi) ?? []).length);
-    const d = 0.1 + sil * 0.16;
-    const p = {texto: w, inicio: t, fin: t + d};
-    t += d + (/[.,?!»]$/.test(w) ? 0.22 : 0.03);
-    return p;
-  });
-}
-
-const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
-
-const resultado = [];
-let t = INICIO;
+const tomas = [];
 for (let i = 0; i < guion.lineas.length; i++) {
   const l = guion.lineas[i];
-  if (i > 0 && l.rotulo) t += PAUSA_ESCENA;
-  let palabras;
-  let archivo = null;
-  let dur;
   if (sinVoz) {
-    palabras = estimar(l.texto);
-    dur = palabras[palabras.length - 1].fin;
+    const palabras = estimar(l.texto);
+    tomas.push({palabras, duracion: palabras[palabras.length - 1].fin});
   } else {
     const r = await tts(l, i, guion.lineas[i - 1]?.texto, guion.lineas[i + 1]?.texto);
-    archivo = r.archivo;
-    palabras = palabrasDesdeAlineacion(l.texto, r.alineacion);
-    dur = duracionAudio(path.join(out, archivo));
-    process.stdout.write(`voz ${i + 1}/${guion.lineas.length} (${dur.toFixed(2)} s)\n`);
+    const duracion = duracionAudio(path.join(out, r.audio));
+    tomas.push({palabras: palabrasDesdeAlineacion(l.texto, r.alineacion), duracion, audio: r.audio});
+    console.log(`voz ${i + 1}/${guion.lineas.length} (${duracion.toFixed(2)} s)`);
   }
-  const claves = (l.clave ?? '').split(/\s+/).map(norm);
-  resultado.push({
-    ...l,
-    audio: archivo,
-    inicio: t,
-    fin: t + dur,
-    palabras: palabras.map((p) => ({texto: p.texto, inicio: t + p.inicio, fin: t + p.fin, clave: claves.includes(norm(p.texto))})),
-  });
-  t += dur + PAUSA;
 }
-const duracion = t + 1.2;
-const episodio = {...guion, lineas: resultado, duracion, conVoz: !sinVoz};
+const episodio = {...montarLineas(guion, tomas), conVoz: !sinVoz};
 fs.writeFileSync(path.join(out, 'episodio.json'), JSON.stringify(episodio, null, 1));
-console.log(`OK ${guion.id}: ${resultado.length} líneas, ${duracion.toFixed(1)} s, ${guion.lineas.reduce((a, l) => a + limpiar(l.texto).length, 0)} caracteres`);
+const chars = guion.lineas.reduce((a, l) => a + limpiar(l.texto).length, 0);
+console.log(`OK ${guion.id}: ${episodio.lineas.length} líneas, ${episodio.duracion.toFixed(1)} s, ${chars} caracteres`);

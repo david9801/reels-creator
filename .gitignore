@@ -1,7 +1,11 @@
-node_modules/
-.venv-blender/
+node_modules
+.venv-blender
 out/
 video/public/ep/*/audio/
-video/node_modules/.remotion/
-*.log
 __pycache__/
+*.log
+
+# claves: solo se sube la plantilla
+.env
+.env.*
+!.env.example

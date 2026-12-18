@@ -2,12 +2,13 @@ import React from 'react';
 import {interpolate, Easing} from 'remotion';
 import {Episodio} from './tipos';
 import {fuente} from './fuente';
+import {rotuloActivo} from './logica';
 
 // Banner rojo superior: fija el contexto (día, hora, lugar). Dura hasta el siguiente rótulo.
 export const Rotulo: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
-  const l = [...ep.lineas].reverse().find((x) => x.rotulo && t >= x.inicio - 0.15);
-  if (!l) return null;
-  const desde = l.inicio - 0.15;
+  const r = rotuloActivo(ep, t);
+  if (!r) return null;
+  const {desde} = r;
   const x = interpolate(t - desde, [0, 0.3], [-1100, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   return (
     <div style={{position: 'absolute', top: 210, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
@@ -18,7 +19,7 @@ export const Rotulo: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
           boxShadow: '0 10px 0 rgba(0,0,0,.3)', textTransform: 'uppercase',
         }}
       >
-        {l.rotulo}
+        {r.texto}
       </div>
     </div>
   );
