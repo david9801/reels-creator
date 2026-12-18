@@ -4,3 +4,4 @@ out/
 video/public/ep/*/audio/
 video/node_modules/.remotion/
 *.log
+__pycache__/
