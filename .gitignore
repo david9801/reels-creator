@@ -1,0 +1,6 @@
+node_modules/
+.venv-blender/
+out/
+video/public/ep/*/audio/
+video/node_modules/.remotion/
+*.log

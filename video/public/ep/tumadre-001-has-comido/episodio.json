@@ -1,0 +1,1926 @@
+{
+ "id": "tumadre-001-has-comido",
+ "cuenta": "tumadre.dice",
+ "titulo": "¿Has comido?",
+ "caption": "Una cosa rápida, decías. 🥡 #tumadredice #madres #tapers",
+ "reparto": {
+  "narrador": {
+   "voz": "narrador"
+  },
+  "madre": {
+   "modelo": "madre",
+   "voz": "madre"
+  },
+  "hijo": {
+   "modelo": "hijo",
+   "voz": "hijo"
+  }
+ },
+ "escenas": {
+  "sofa": {
+   "decorado": "piso",
+   "actores": [
+    {
+     "id": "hijo",
+     "pos": [
+      0.35,
+      0.16,
+      -2.37
+     ],
+     "giro": -8,
+     "clip": "sit_phone",
+     "clipHabla": "sit_phone"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "movil",
+     "actor": "hijo",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.07,
+      -0.02
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "cocina": {
+   "decorado": "cocina",
+   "actores": [
+    {
+     "id": "madre",
+     "pos": [
+      0.35,
+      0,
+      -2
+     ],
+     "giro": -12,
+     "clip": "phone",
+     "clipHabla": "phone"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "movil",
+     "actor": "madre",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.07,
+      -0.02
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "puerta": {
+   "decorado": "piso",
+   "actores": [
+    {
+     "id": "hijo",
+     "pos": [
+      -0.5,
+      0,
+      -0.6
+     ],
+     "giro": 0,
+     "clip": "idle",
+     "clipHabla": "talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "caja",
+     "pos": [
+      -1.15,
+      0,
+      -0.35
+     ],
+     "giro": [
+      0,
+      20,
+      0
+     ],
+     "cae": true,
+     "desdeLinea": 18
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      -0.45,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      8,
+      0
+     ],
+     "cae": true,
+     "desdeLinea": 19
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      -0.15,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      -6,
+      0
+     ],
+     "cae": true,
+     "desdeLinea": 19
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      0.15,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      4,
+      0
+     ],
+     "cae": true,
+     "desdeLinea": 19
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      0.45,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      -10,
+      0
+     ],
+     "cae": true,
+     "desdeLinea": 19
+    }
+   ]
+  },
+  "llamada2": {
+   "decorado": "piso",
+   "actores": [
+    {
+     "id": "hijo",
+     "pos": [
+      0.2,
+      0,
+      -0.5
+     ],
+     "giro": 0,
+     "clip": "phone",
+     "clipHabla": "phone"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "movil",
+     "actor": "hijo",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.07,
+      -0.02
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      -0.45,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      8,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      -0.15,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      -6,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      0.15,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      4,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      0.45,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      -10,
+      0
+     ]
+    }
+   ]
+  },
+  "domingo": {
+   "decorado": "piso",
+   "actores": [
+    {
+     "id": "hijo",
+     "pos": [
+      0.55,
+      0,
+      -0.4
+     ],
+     "giro": -35,
+     "clip": "idle",
+     "clipHabla": "talk"
+    },
+    {
+     "id": "madre",
+     "pos": [
+      -0.55,
+      0,
+      -0.3
+     ],
+     "giro": 35,
+     "clip": "hands_hips",
+     "clipHabla": "talk_both",
+     "entra": {
+      "desde": [
+       -3.8,
+       -0.3
+      ],
+      "seg": 2.2,
+      "clip": "walk_carry"
+     }
+    }
+   ],
+   "props": [
+    {
+     "modelo": "nevera",
+     "actor": "madre",
+     "hueso": "root",
+     "pos": [
+      0,
+      0.62,
+      0.42
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "hastaSeg": 2.2
+    },
+    {
+     "modelo": "nevera",
+     "pos": [
+      -0.55,
+      0,
+      0.25
+     ],
+     "giro": [
+      0,
+      30,
+      0
+     ],
+     "desdeSeg": 2.2
+    }
+   ]
+  },
+  "final": {
+   "decorado": "piso",
+   "luz": "noche",
+   "actores": [
+    {
+     "id": "hijo",
+     "pos": [
+      0,
+      0.16,
+      -2.37
+     ],
+     "giro": 0,
+     "clip": "sit_eat",
+     "clipHabla": "sit_talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "nevera",
+     "pos": [
+      1.15,
+      0,
+      -1.45
+     ],
+     "giro": [
+      0,
+      -25,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "actor": "hijo",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.08,
+      -0.04
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      -0.3,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      10,
+      0
+     ]
+    },
+    {
+     "modelo": "taper",
+     "pos": [
+      0.05,
+      0.45,
+      -1.2
+     ],
+     "giro": [
+      0,
+      -8,
+      0
+     ]
+    },
+    {
+     "modelo": "nota",
+     "pos": [
+      0.4,
+      0.455,
+      -1.05
+     ],
+     "giro": [
+      -90,
+      0,
+      20
+     ]
+    }
+   ]
+  }
+ },
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "Llamas a tu madre.",
+   "clave": "madre",
+   "escena": "sofa",
+   "plano": "general",
+   "rotulo": "MARTES, 21:30",
+   "audio": null,
+   "inicio": 0.35,
+   "fin": 1.8000000000000003,
+   "palabras": [
+    {
+     "texto": "Llamas",
+     "inicio": 0.35,
+     "fin": 0.77,
+     "clave": false
+    },
+    {
+     "texto": "a",
+     "inicio": 0.8,
+     "fin": 1.06,
+     "clave": false
+    },
+    {
+     "texto": "tu",
+     "inicio": 1.09,
+     "fin": 1.35,
+     "clave": false
+    },
+    {
+     "texto": "madre.",
+     "inicio": 1.3800000000000003,
+     "fin": 1.8000000000000003,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Para una cosa rápida.",
+   "clave": "rápida",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 2.08,
+   "fin": 4.01,
+   "palabras": [
+    {
+     "texto": "Para",
+     "inicio": 2.08,
+     "fin": 2.5,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 2.5300000000000002,
+     "fin": 2.95,
+     "clave": false
+    },
+    {
+     "texto": "cosa",
+     "inicio": 2.9800000000000004,
+     "fin": 3.4000000000000004,
+     "clave": false
+    },
+    {
+     "texto": "rápida.",
+     "inicio": 3.43,
+     "fin": 4.01,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "¿Has comido?",
+   "clave": "comido",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 4.29,
+   "fin": 5.16,
+   "palabras": [
+    {
+     "texto": "¿Has",
+     "inicio": 4.29,
+     "fin": 4.55,
+     "clave": false
+    },
+    {
+     "texto": "comido?",
+     "inicio": 4.58,
+     "fin": 5.16,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Ni hola.",
+   "clave": "hola",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 5.4399999999999995,
+   "fin": 6.1499999999999995,
+   "palabras": [
+    {
+     "texto": "Ni",
+     "inicio": 5.4399999999999995,
+     "fin": 5.699999999999999,
+     "clave": false
+    },
+    {
+     "texto": "hola.",
+     "inicio": 5.7299999999999995,
+     "fin": 6.1499999999999995,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Le dices que sí.",
+   "clave": "sí",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 6.43,
+   "fin": 7.72,
+   "palabras": [
+    {
+     "texto": "Le",
+     "inicio": 6.43,
+     "fin": 6.6899999999999995,
+     "clave": false
+    },
+    {
+     "texto": "dices",
+     "inicio": 6.72,
+     "fin": 7.14,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 7.17,
+     "fin": 7.43,
+     "clave": false
+    },
+    {
+     "texto": "sí.",
+     "inicio": 7.46,
+     "fin": 7.72,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "¿Y qué has comido?",
+   "clave": "qué",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 8,
+   "fin": 9.45,
+   "palabras": [
+    {
+     "texto": "¿Y",
+     "inicio": 8,
+     "fin": 8.26,
+     "clave": false
+    },
+    {
+     "texto": "qué",
+     "inicio": 8.29,
+     "fin": 8.55,
+     "clave": true
+    },
+    {
+     "texto": "has",
+     "inicio": 8.58,
+     "fin": 8.84,
+     "clave": false
+    },
+    {
+     "texto": "comido?",
+     "inicio": 8.870000000000001,
+     "fin": 9.45,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Ahí está. La pregunta trampa.",
+   "clave": "trampa",
+   "escena": "sofa",
+   "plano": "general",
+   "audio": null,
+   "inicio": 9.73,
+   "fin": 12.14,
+   "palabras": [
+    {
+     "texto": "Ahí",
+     "inicio": 9.73,
+     "fin": 10.15,
+     "clave": false
+    },
+    {
+     "texto": "está.",
+     "inicio": 10.18,
+     "fin": 10.600000000000001,
+     "clave": false
+    },
+    {
+     "texto": "La",
+     "inicio": 10.82,
+     "fin": 11.08,
+     "clave": false
+    },
+    {
+     "texto": "pregunta",
+     "inicio": 11.110000000000001,
+     "fin": 11.690000000000001,
+     "clave": false
+    },
+    {
+     "texto": "trampa.",
+     "inicio": 11.72,
+     "fin": 12.14,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "hijo",
+   "texto": "Un poco de pasta.",
+   "clave": "pasta",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 12.420000000000002,
+   "fin": 13.870000000000001,
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 12.420000000000002,
+     "fin": 12.680000000000001,
+     "clave": false
+    },
+    {
+     "texto": "poco",
+     "inicio": 12.71,
+     "fin": 13.130000000000003,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 13.160000000000002,
+     "fin": 13.420000000000002,
+     "clave": false
+    },
+    {
+     "texto": "pasta.",
+     "inicio": 13.450000000000003,
+     "fin": 13.870000000000001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "¿Un poco?",
+   "clave": "poco",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 14.150000000000002,
+   "fin": 14.860000000000003,
+   "palabras": [
+    {
+     "texto": "¿Un",
+     "inicio": 14.150000000000002,
+     "fin": 14.410000000000002,
+     "clave": false
+    },
+    {
+     "texto": "poco?",
+     "inicio": 14.440000000000001,
+     "fin": 14.860000000000003,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "¿Cuánto es un poco?",
+   "clave": "cuánto",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 15.140000000000002,
+   "fin": 16.590000000000003,
+   "palabras": [
+    {
+     "texto": "¿Cuánto",
+     "inicio": 15.140000000000002,
+     "fin": 15.560000000000002,
+     "clave": true
+    },
+    {
+     "texto": "es",
+     "inicio": 15.590000000000002,
+     "fin": 15.850000000000003,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 15.880000000000003,
+     "fin": 16.14,
+     "clave": false
+    },
+    {
+     "texto": "poco?",
+     "inicio": 16.17,
+     "fin": 16.590000000000003,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "hijo",
+   "texto": "Pues un plato.",
+   "clave": "plato",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 16.87,
+   "fin": 17.87,
+   "palabras": [
+    {
+     "texto": "Pues",
+     "inicio": 16.87,
+     "fin": 17.130000000000003,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 17.16,
+     "fin": 17.42,
+     "clave": false
+    },
+    {
+     "texto": "plato.",
+     "inicio": 17.450000000000003,
+     "fin": 17.87,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "¿Con qué?",
+   "clave": "qué",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 18.150000000000002,
+   "fin": 18.700000000000003,
+   "palabras": [
+    {
+     "texto": "¿Con",
+     "inicio": 18.150000000000002,
+     "fin": 18.410000000000004,
+     "clave": false
+    },
+    {
+     "texto": "qué?",
+     "inicio": 18.44,
+     "fin": 18.700000000000003,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "hijo",
+   "texto": "Con tomate.",
+   "clave": "tomate",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 18.980000000000004,
+   "fin": 19.850000000000005,
+   "palabras": [
+    {
+     "texto": "Con",
+     "inicio": 18.980000000000004,
+     "fin": 19.240000000000006,
+     "clave": false
+    },
+    {
+     "texto": "tomate.",
+     "inicio": 19.270000000000003,
+     "fin": 19.850000000000005,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "¿De bote?",
+   "clave": "bote",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 20.130000000000003,
+   "fin": 20.840000000000003,
+   "palabras": [
+    {
+     "texto": "¿De",
+     "inicio": 20.130000000000003,
+     "fin": 20.390000000000004,
+     "clave": false
+    },
+    {
+     "texto": "bote?",
+     "inicio": 20.42,
+     "fin": 20.840000000000003,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Tres segundos de silencio.",
+   "clave": "silencio",
+   "escena": "sofa",
+   "plano": "general",
+   "audio": null,
+   "inicio": 21.12,
+   "fin": 22.89,
+   "palabras": [
+    {
+     "texto": "Tres",
+     "inicio": 21.12,
+     "fin": 21.380000000000003,
+     "clave": false
+    },
+    {
+     "texto": "segundos",
+     "inicio": 21.41,
+     "fin": 21.990000000000002,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 22.02,
+     "fin": 22.28,
+     "clave": false
+    },
+    {
+     "texto": "silencio.",
+     "inicio": 22.310000000000002,
+     "fin": 22.89,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "Vale. Yo no digo nada.",
+   "clave": "nada",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 23.17,
+   "fin": 25.26,
+   "palabras": [
+    {
+     "texto": "Vale.",
+     "inicio": 23.17,
+     "fin": 23.590000000000003,
+     "clave": false
+    },
+    {
+     "texto": "Yo",
+     "inicio": 23.810000000000002,
+     "fin": 24.07,
+     "clave": false
+    },
+    {
+     "texto": "no",
+     "inicio": 24.1,
+     "fin": 24.360000000000003,
+     "clave": false
+    },
+    {
+     "texto": "digo",
+     "inicio": 24.39,
+     "fin": 24.810000000000002,
+     "clave": false
+    },
+    {
+     "texto": "nada.",
+     "inicio": 24.840000000000003,
+     "fin": 25.26,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Lo ha dicho todo.",
+   "clave": "todo",
+   "escena": "sofa",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 25.540000000000003,
+   "fin": 26.990000000000002,
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 25.540000000000003,
+     "fin": 25.800000000000004,
+     "clave": false
+    },
+    {
+     "texto": "ha",
+     "inicio": 25.830000000000002,
+     "fin": 26.090000000000003,
+     "clave": false
+    },
+    {
+     "texto": "dicho",
+     "inicio": 26.120000000000005,
+     "fin": 26.540000000000003,
+     "clave": false
+    },
+    {
+     "texto": "todo.",
+     "inicio": 26.570000000000004,
+     "fin": 26.990000000000002,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Al día siguiente llaman a tu puerta.",
+   "clave": "puerta",
+   "escena": "puerta",
+   "plano": "general",
+   "rotulo": "MIÉRCOLES, 9:00",
+   "audio": null,
+   "inicio": 27.770000000000003,
+   "fin": 30.410000000000004,
+   "palabras": [
+    {
+     "texto": "Al",
+     "inicio": 27.770000000000003,
+     "fin": 28.030000000000005,
+     "clave": false
+    },
+    {
+     "texto": "día",
+     "inicio": 28.060000000000002,
+     "fin": 28.320000000000004,
+     "clave": false
+    },
+    {
+     "texto": "siguiente",
+     "inicio": 28.35,
+     "fin": 28.930000000000003,
+     "clave": false
+    },
+    {
+     "texto": "llaman",
+     "inicio": 28.960000000000004,
+     "fin": 29.380000000000003,
+     "clave": false
+    },
+    {
+     "texto": "a",
+     "inicio": 29.410000000000004,
+     "fin": 29.67,
+     "clave": false
+    },
+    {
+     "texto": "tu",
+     "inicio": 29.700000000000003,
+     "fin": 29.960000000000004,
+     "clave": false
+    },
+    {
+     "texto": "puerta.",
+     "inicio": 29.990000000000002,
+     "fin": 30.410000000000004,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Un mensajero. Con una caja.",
+   "clave": "caja",
+   "escena": "puerta",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 30.690000000000005,
+   "fin": 33.10000000000001,
+   "palabras": [
+    {
+     "texto": "Un",
+     "inicio": 30.690000000000005,
+     "fin": 30.950000000000006,
+     "clave": false
+    },
+    {
+     "texto": "mensajero.",
+     "inicio": 30.980000000000004,
+     "fin": 31.720000000000006,
+     "clave": false
+    },
+    {
+     "texto": "Con",
+     "inicio": 31.940000000000005,
+     "fin": 32.2,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 32.230000000000004,
+     "fin": 32.650000000000006,
+     "clave": false
+    },
+    {
+     "texto": "caja.",
+     "inicio": 32.68000000000001,
+     "fin": 33.10000000000001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Dentro, cuatro tápers.",
+   "clave": "cuatro",
+   "escena": "puerta",
+   "plano": "general",
+   "audio": null,
+   "inicio": 33.38,
+   "fin": 34.89,
+   "palabras": [
+    {
+     "texto": "Dentro,",
+     "inicio": 33.38,
+     "fin": 33.800000000000004,
+     "clave": false
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 34.02,
+     "fin": 34.440000000000005,
+     "clave": true
+    },
+    {
+     "texto": "tápers.",
+     "inicio": 34.470000000000006,
+     "fin": 34.89,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Con etiquetas.",
+   "clave": "etiquetas",
+   "escena": "puerta",
+   "plano": "general",
+   "audio": null,
+   "inicio": 35.17,
+   "fin": 36.2,
+   "palabras": [
+    {
+     "texto": "Con",
+     "inicio": 35.17,
+     "fin": 35.43,
+     "clave": false
+    },
+    {
+     "texto": "etiquetas.",
+     "inicio": 35.46,
+     "fin": 36.2,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Lunes. Martes. Miércoles. Jueves.",
+   "clave": "jueves",
+   "escena": "puerta",
+   "plano": "general",
+   "audio": null,
+   "inicio": 36.480000000000004,
+   "fin": 38.980000000000004,
+   "palabras": [
+    {
+     "texto": "Lunes.",
+     "inicio": 36.480000000000004,
+     "fin": 36.900000000000006,
+     "clave": false
+    },
+    {
+     "texto": "Martes.",
+     "inicio": 37.120000000000005,
+     "fin": 37.540000000000006,
+     "clave": false
+    },
+    {
+     "texto": "Miércoles.",
+     "inicio": 37.760000000000005,
+     "fin": 38.34,
+     "clave": false
+    },
+    {
+     "texto": "Jueves.",
+     "inicio": 38.56,
+     "fin": 38.980000000000004,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "El viernes no, que el viernes sales.",
+   "clave": "sales",
+   "escena": "puerta",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 39.260000000000005,
+   "fin": 41.93000000000001,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 39.260000000000005,
+     "fin": 39.52,
+     "clave": false
+    },
+    {
+     "texto": "viernes",
+     "inicio": 39.550000000000004,
+     "fin": 39.970000000000006,
+     "clave": false
+    },
+    {
+     "texto": "no,",
+     "inicio": 40.00000000000001,
+     "fin": 40.260000000000005,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 40.480000000000004,
+     "fin": 40.74,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 40.77,
+     "fin": 41.03000000000001,
+     "clave": false
+    },
+    {
+     "texto": "viernes",
+     "inicio": 41.06,
+     "fin": 41.480000000000004,
+     "clave": false
+    },
+    {
+     "texto": "sales.",
+     "inicio": 41.510000000000005,
+     "fin": 41.93000000000001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "No le has dicho que sales.",
+   "clave": "dicho",
+   "escena": "puerta",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 42.21000000000001,
+   "fin": 44.24000000000001,
+   "palabras": [
+    {
+     "texto": "No",
+     "inicio": 42.21000000000001,
+     "fin": 42.470000000000006,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 42.50000000000001,
+     "fin": 42.760000000000005,
+     "clave": false
+    },
+    {
+     "texto": "has",
+     "inicio": 42.790000000000006,
+     "fin": 43.05000000000001,
+     "clave": false
+    },
+    {
+     "texto": "dicho",
+     "inicio": 43.080000000000005,
+     "fin": 43.50000000000001,
+     "clave": true
+    },
+    {
+     "texto": "que",
+     "inicio": 43.53000000000001,
+     "fin": 43.790000000000006,
+     "clave": false
+    },
+    {
+     "texto": "sales.",
+     "inicio": 43.82000000000001,
+     "fin": 44.24000000000001,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Pero lo sabe.",
+   "clave": "sabe",
+   "escena": "puerta",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 44.52000000000001,
+   "fin": 45.68000000000001,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 44.52000000000001,
+     "fin": 44.94000000000001,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 44.97000000000001,
+     "fin": 45.23000000000001,
+     "clave": false
+    },
+    {
+     "texto": "sabe.",
+     "inicio": 45.26000000000001,
+     "fin": 45.68000000000001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Intentas devolverlos.",
+   "clave": "devolverlos",
+   "escena": "llamada2",
+   "plano": "general",
+   "audio": null,
+   "inicio": 45.96000000000001,
+   "fin": 47.31000000000001,
+   "palabras": [
+    {
+     "texto": "Intentas",
+     "inicio": 45.96000000000001,
+     "fin": 46.540000000000006,
+     "clave": false
+    },
+    {
+     "texto": "devolverlos.",
+     "inicio": 46.57000000000001,
+     "fin": 47.31000000000001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "hijo",
+   "texto": "Mamá, que no hace falta, de verdad.",
+   "clave": "falta",
+   "escena": "llamada2",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 47.59000000000001,
+   "fin": 50.610000000000014,
+   "palabras": [
+    {
+     "texto": "Mamá,",
+     "inicio": 47.59000000000001,
+     "fin": 48.01000000000001,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 48.23000000000001,
+     "fin": 48.49000000000001,
+     "clave": false
+    },
+    {
+     "texto": "no",
+     "inicio": 48.52000000000001,
+     "fin": 48.78000000000001,
+     "clave": false
+    },
+    {
+     "texto": "hace",
+     "inicio": 48.81000000000001,
+     "fin": 49.23000000000001,
+     "clave": false
+    },
+    {
+     "texto": "falta,",
+     "inicio": 49.26000000000001,
+     "fin": 49.680000000000014,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 49.90000000000001,
+     "fin": 50.16000000000001,
+     "clave": false
+    },
+    {
+     "texto": "verdad.",
+     "inicio": 50.19000000000001,
+     "fin": 50.610000000000014,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "Ah. Muy bien. Tú verás.",
+   "clave": "verás",
+   "escena": "cocina",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 50.890000000000015,
+   "fin": 52.850000000000016,
+   "palabras": [
+    {
+     "texto": "Ah.",
+     "inicio": 50.890000000000015,
+     "fin": 51.15000000000001,
+     "clave": false
+    },
+    {
+     "texto": "Muy",
+     "inicio": 51.37000000000001,
+     "fin": 51.63000000000002,
+     "clave": false
+    },
+    {
+     "texto": "bien.",
+     "inicio": 51.66000000000002,
+     "fin": 51.920000000000016,
+     "clave": false
+    },
+    {
+     "texto": "Tú",
+     "inicio": 52.140000000000015,
+     "fin": 52.40000000000001,
+     "clave": false
+    },
+    {
+     "texto": "verás.",
+     "inicio": 52.430000000000014,
+     "fin": 52.850000000000016,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "«Tú verás». Lo peor que te puede decir una madre.",
+   "clave": "peor",
+   "escena": "llamada2",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 53.13000000000002,
+   "fin": 56.990000000000016,
+   "palabras": [
+    {
+     "texto": "«Tú",
+     "inicio": 53.13000000000002,
+     "fin": 53.390000000000015,
+     "clave": false
+    },
+    {
+     "texto": "verás».",
+     "inicio": 53.420000000000016,
+     "fin": 53.84000000000002,
+     "clave": false
+    },
+    {
+     "texto": "Lo",
+     "inicio": 54.06000000000002,
+     "fin": 54.320000000000014,
+     "clave": false
+    },
+    {
+     "texto": "peor",
+     "inicio": 54.350000000000016,
+     "fin": 54.610000000000014,
+     "clave": true
+    },
+    {
+     "texto": "que",
+     "inicio": 54.640000000000015,
+     "fin": 54.90000000000002,
+     "clave": false
+    },
+    {
+     "texto": "te",
+     "inicio": 54.930000000000014,
+     "fin": 55.19000000000002,
+     "clave": false
+    },
+    {
+     "texto": "puede",
+     "inicio": 55.22000000000002,
+     "fin": 55.640000000000015,
+     "clave": false
+    },
+    {
+     "texto": "decir",
+     "inicio": 55.670000000000016,
+     "fin": 56.09000000000002,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 56.12000000000002,
+     "fin": 56.54000000000002,
+     "clave": false
+    },
+    {
+     "texto": "madre.",
+     "inicio": 56.570000000000014,
+     "fin": 56.990000000000016,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "El domingo aparece en tu piso.",
+   "clave": "domingo",
+   "escena": "domingo",
+   "plano": "general",
+   "rotulo": "DOMINGO, 13:00",
+   "audio": null,
+   "inicio": 57.77000000000002,
+   "fin": 60.44000000000002,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 57.77000000000002,
+     "fin": 58.030000000000015,
+     "clave": false
+    },
+    {
+     "texto": "domingo",
+     "inicio": 58.06000000000002,
+     "fin": 58.640000000000015,
+     "clave": true
+    },
+    {
+     "texto": "aparece",
+     "inicio": 58.670000000000016,
+     "fin": 59.41000000000002,
+     "clave": false
+    },
+    {
+     "texto": "en",
+     "inicio": 59.44000000000002,
+     "fin": 59.70000000000002,
+     "clave": false
+    },
+    {
+     "texto": "tu",
+     "inicio": 59.73000000000002,
+     "fin": 59.990000000000016,
+     "clave": false
+    },
+    {
+     "texto": "piso.",
+     "inicio": 60.02000000000002,
+     "fin": 60.44000000000002,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Con una nevera portátil.",
+   "clave": "nevera",
+   "escena": "domingo",
+   "plano": "general",
+   "audio": null,
+   "inicio": 60.72000000000002,
+   "fin": 62.65000000000002,
+   "palabras": [
+    {
+     "texto": "Con",
+     "inicio": 60.72000000000002,
+     "fin": 60.98000000000002,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 61.01000000000002,
+     "fin": 61.43000000000002,
+     "clave": false
+    },
+    {
+     "texto": "nevera",
+     "inicio": 61.46000000000002,
+     "fin": 62.04000000000002,
+     "clave": true
+    },
+    {
+     "texto": "portátil.",
+     "inicio": 62.07000000000002,
+     "fin": 62.65000000000002,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "Es por si acaso.",
+   "clave": "acaso",
+   "escena": "domingo",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 62.93000000000002,
+   "fin": 64.38000000000002,
+   "palabras": [
+    {
+     "texto": "Es",
+     "inicio": 62.93000000000002,
+     "fin": 63.19000000000002,
+     "clave": false
+    },
+    {
+     "texto": "por",
+     "inicio": 63.22000000000002,
+     "fin": 63.48000000000002,
+     "clave": false
+    },
+    {
+     "texto": "si",
+     "inicio": 63.51000000000002,
+     "fin": 63.770000000000024,
+     "clave": false
+    },
+    {
+     "texto": "acaso.",
+     "inicio": 63.80000000000002,
+     "fin": 64.38000000000002,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "hijo",
+   "texto": "¿Por si acaso qué?",
+   "clave": "qué",
+   "escena": "domingo",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 64.66000000000003,
+   "fin": 66.11000000000003,
+   "palabras": [
+    {
+     "texto": "¿Por",
+     "inicio": 64.66000000000003,
+     "fin": 64.92000000000003,
+     "clave": false
+    },
+    {
+     "texto": "si",
+     "inicio": 64.95000000000003,
+     "fin": 65.21000000000002,
+     "clave": false
+    },
+    {
+     "texto": "acaso",
+     "inicio": 65.24000000000002,
+     "fin": 65.82000000000002,
+     "clave": false
+    },
+    {
+     "texto": "qué?",
+     "inicio": 65.85000000000002,
+     "fin": 66.11000000000003,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "Por si acaso.",
+   "clave": "acaso",
+   "escena": "domingo",
+   "plano": "madre",
+   "audio": null,
+   "inicio": 66.39000000000003,
+   "fin": 67.55000000000003,
+   "palabras": [
+    {
+     "texto": "Por",
+     "inicio": 66.39000000000003,
+     "fin": 66.65000000000003,
+     "clave": false
+    },
+    {
+     "texto": "si",
+     "inicio": 66.68000000000004,
+     "fin": 66.94000000000003,
+     "clave": false
+    },
+    {
+     "texto": "acaso.",
+     "inicio": 66.97000000000003,
+     "fin": 67.55000000000003,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Te da un beso. Y se va.",
+   "clave": "beso",
+   "escena": "domingo",
+   "plano": "general",
+   "audio": null,
+   "inicio": 67.83000000000003,
+   "fin": 70.18000000000002,
+   "palabras": [
+    {
+     "texto": "Te",
+     "inicio": 67.83000000000003,
+     "fin": 68.09000000000003,
+     "clave": false
+    },
+    {
+     "texto": "da",
+     "inicio": 68.12000000000003,
+     "fin": 68.38000000000002,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 68.41000000000003,
+     "fin": 68.67000000000003,
+     "clave": false
+    },
+    {
+     "texto": "beso.",
+     "inicio": 68.70000000000003,
+     "fin": 69.12000000000003,
+     "clave": true
+    },
+    {
+     "texto": "Y",
+     "inicio": 69.34000000000003,
+     "fin": 69.60000000000002,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 69.63000000000002,
+     "fin": 69.89000000000003,
+     "clave": false
+    },
+    {
+     "texto": "va.",
+     "inicio": 69.92000000000003,
+     "fin": 70.18000000000002,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Esa noche abres la nevera.",
+   "clave": "nevera",
+   "escena": "final",
+   "plano": "general",
+   "rotulo": "DOMINGO, 23:40",
+   "audio": null,
+   "inicio": 70.96000000000002,
+   "fin": 73.18000000000002,
+   "palabras": [
+    {
+     "texto": "Esa",
+     "inicio": 70.96000000000002,
+     "fin": 71.38000000000002,
+     "clave": false
+    },
+    {
+     "texto": "noche",
+     "inicio": 71.41000000000003,
+     "fin": 71.83000000000003,
+     "clave": false
+    },
+    {
+     "texto": "abres",
+     "inicio": 71.86000000000003,
+     "fin": 72.28000000000003,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 72.31000000000002,
+     "fin": 72.57000000000002,
+     "clave": false
+    },
+    {
+     "texto": "nevera.",
+     "inicio": 72.60000000000002,
+     "fin": 73.18000000000002,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Hay una nota.",
+   "clave": "nota",
+   "escena": "final",
+   "plano": "nota",
+   "audio": null,
+   "inicio": 73.46000000000002,
+   "fin": 74.62000000000002,
+   "palabras": [
+    {
+     "texto": "Hay",
+     "inicio": 73.46000000000002,
+     "fin": 73.72000000000003,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 73.75000000000003,
+     "fin": 74.17000000000002,
+     "clave": false
+    },
+    {
+     "texto": "nota.",
+     "inicio": 74.20000000000002,
+     "fin": 74.62000000000002,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "madre",
+   "texto": "Para cuando no comes.",
+   "clave": "comes",
+   "escena": "final",
+   "plano": "nota",
+   "audio": null,
+   "inicio": 74.90000000000002,
+   "fin": 76.51000000000002,
+   "palabras": [
+    {
+     "texto": "Para",
+     "inicio": 74.90000000000002,
+     "fin": 75.32000000000002,
+     "clave": false
+    },
+    {
+     "texto": "cuando",
+     "inicio": 75.35000000000002,
+     "fin": 75.77000000000002,
+     "clave": false
+    },
+    {
+     "texto": "no",
+     "inicio": 75.80000000000003,
+     "fin": 76.06000000000002,
+     "clave": false
+    },
+    {
+     "texto": "comes.",
+     "inicio": 76.09000000000002,
+     "fin": 76.51000000000002,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Te los comes todos. En el sofá. A oscuras.",
+   "clave": "todos",
+   "escena": "final",
+   "plano": "hijo",
+   "audio": null,
+   "inicio": 76.79000000000002,
+   "fin": 80.55000000000003,
+   "palabras": [
+    {
+     "texto": "Te",
+     "inicio": 76.79000000000002,
+     "fin": 77.05000000000003,
+     "clave": false
+    },
+    {
+     "texto": "los",
+     "inicio": 77.08000000000003,
+     "fin": 77.34000000000002,
+     "clave": false
+    },
+    {
+     "texto": "comes",
+     "inicio": 77.37000000000002,
+     "fin": 77.79000000000002,
+     "clave": false
+    },
+    {
+     "texto": "todos.",
+     "inicio": 77.82000000000002,
+     "fin": 78.24000000000002,
+     "clave": true
+    },
+    {
+     "texto": "En",
+     "inicio": 78.46000000000002,
+     "fin": 78.72000000000003,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 78.75000000000001,
+     "fin": 79.01000000000002,
+     "clave": false
+    },
+    {
+     "texto": "sofá.",
+     "inicio": 79.04000000000002,
+     "fin": 79.46000000000002,
+     "clave": false
+    },
+    {
+     "texto": "A",
+     "inicio": 79.68000000000002,
+     "fin": 79.94000000000003,
+     "clave": false
+    },
+    {
+     "texto": "oscuras.",
+     "inicio": 79.97000000000003,
+     "fin": 80.55000000000003,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "hijo",
+   "texto": "Vale, mamá. Vale.",
+   "clave": "vale",
+   "escena": "final",
+   "plano": "general",
+   "audio": null,
+   "inicio": 80.83000000000003,
+   "fin": 82.53000000000003,
+   "palabras": [
+    {
+     "texto": "Vale,",
+     "inicio": 80.83000000000003,
+     "fin": 81.25000000000003,
+     "clave": true
+    },
+    {
+     "texto": "mamá.",
+     "inicio": 81.47000000000003,
+     "fin": 81.89000000000003,
+     "clave": false
+    },
+    {
+     "texto": "Vale.",
+     "inicio": 82.11000000000003,
+     "fin": 82.53000000000003,
+     "clave": true
+    }
+   ]
+  }
+ ],
+ "duracion": 84.01000000000003,
+ "conVoz": false
+}
