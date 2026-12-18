@@ -16,6 +16,7 @@
     "modelos": ".venv-blender/bin/python blender/characters.py video/public/models && .venv-blender/bin/python blender/sets.py video/public/models",
     "render": "cd video && node tools/render.mjs",
     "poses": "cd video && node tools/poses.mjs",
-    "subir": "node --use-env-proxy --no-warnings=UNDICI-EHPA --env-file-if-exists=.env scripts/subir.mjs"
+    "subir": "node --use-env-proxy --no-warnings=UNDICI-EHPA --env-file-if-exists=.env scripts/subir.mjs",
+    "publicar": "node --use-env-proxy --no-warnings=UNDICI-EHPA --env-file-if-exists=.env scripts/publicar.mjs"
   }
 }

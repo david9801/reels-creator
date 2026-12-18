@@ -52,6 +52,17 @@ Bearer. En la nube el proxy inyecta la cabecera `Authorization` con un secreto d
 token (el proxy no puede firmar SigV4 fuera de `amazonaws.com`). En local, pon `CLOUDFLARE_API_TOKEN` en
 `.env`, o el par `R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY` para usar el endpoint S3 con firma SigV4.
 
+## Publicar en Instagram
+
+Solo cuando una persona lo ordena para un episodio concreto (regla 2). El token de Meta lo inyecta el proxy en
+`graph.facebook.com`; en local va en `META_ACCESS_TOKEN`. Hacen falta `IG_USER_ID_TUMADRE` e `IG_USER_ID_TUHIJO`.
+
+```bash
+npm run publicar -- --comprobar                    # comprueba token, cuentas y cuota (no publica)
+npm run publicar -- <id>                           # simulacro: enseña cuenta, vídeo y caption
+npm run publicar -- <id> --confirmar               # sube a R2, publica el Reel, guarda publicado.json y borra de R2
+```
+
 ## Escribir un guion
 
 Copia `episodios/tumadre-001-has-comido/guion.json` como plantilla.
@@ -80,6 +91,7 @@ Copia `episodios/tumadre-001-has-comido/guion.json` como plantilla.
 | `scripts/lib/tiempos.mjs` | Tiempos de palabras desde la alineación de ElevenLabs y montaje de la línea de tiempo |
 | `scripts/lib/validar.mjs` | Validación del guion contra los modelos |
 | `scripts/preparar.mjs` | Voz + tiempos → `video/public/ep/<id>/episodio.json` |
+| `scripts/lib/instagram.mjs`, `scripts/publicar.mjs` | Publicación de Reels con la Graph API (contenedor, espera y publicación) |
 | `scripts/lib/r2.mjs`, `scripts/subir.mjs` | Subida a Cloudflare R2 (API de Cloudflare con token inyectado, o S3 con SigV4 en local) |
 | `video/src/logica.ts` | Lógica pura del montaje: línea actual, clips por actor, subtítulos, rótulo, boca |
 | `video/src/Escena3D.tsx` | Escena React Three Fiber: actores, atrezo, luces y cámara por plano |
