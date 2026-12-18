@@ -12,8 +12,9 @@ const PATRONES = [
   /sk_[a-f0-9]{40,}/, // ElevenLabs
   /EAA[A-Za-z0-9]{60,}/, // token de Meta
   /-----BEGIN [A-Z ]*PRIVATE KEY-----/,
-  /AKIA[0-9A-Z]{16}/,
-  /(ELEVENLABS_API_KEY|META_ACCESS_TOKEN|R2_SECRET_ACCESS_KEY)=\S{8,}/,
+  /AKIA(?!IOSFODNN7EXAMPLE)[0-9A-Z]{16}/, // salvo la clave de ejemplo de la documentación de AWS
+  /(ELEVENLABS_API_KEY|META_ACCESS_TOKEN|R2_SECRET_ACCESS_KEY|CLOUDFLARE_API_TOKEN)=\S{8,}/,
+  /cfat_[A-Za-z0-9_-]{20,}/, // token de Cloudflare
 ];
 
 test('ningún archivo del repo contiene claves', () => {

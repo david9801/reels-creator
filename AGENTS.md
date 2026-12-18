@@ -16,7 +16,7 @@ contenido ni sus personajes. Esta guía vale para cualquier agente (Claude Code,
 
 ## Puesta en marcha
 
-Requisitos: Node 22.18 o superior, ffmpeg, y Python 3.13 con `uv` (solo para regenerar modelos).
+Requisitos: Node 22.21 o superior, ffmpeg, y Python 3.13 con `uv` (solo para regenerar modelos).
 
 ```bash
 cd video && npm ci && cd ..
@@ -27,6 +27,7 @@ uv venv -p 3.13 .venv-blender && uv pip install -p .venv-blender/bin/python bpy=
 ```
 
 `NODE_USE_ENV_PROXY=1` solo hace falta detrás de un proxy HTTP (por ejemplo, en los contenedores de Claude).
+Los scripts de npm que llaman a APIs (`preparar`, `voces`, `subir`) ya usan `--use-env-proxy`.
 
 ## Hacer un episodio
 
@@ -39,6 +40,17 @@ npm run render -- <id>                             # vídeo completo en out/<id>
 ```
 
 El render es por software (`gl: swangle`), sin GPU. `out/<id>.json` guarda cuánto tardó.
+
+```bash
+npm run subir -- --prueba                          # sube, descarga por la URL pública y borra un archivo pequeño
+# necesita R2_ACCOUNT_ID, R2_BUCKET y R2_PUBLIC_URL (en el entorno o en .env)
+npm run subir -- out/<id>.mp4                      # sube el vídeo a R2 y muestra su URL pública
+```
+
+La subida usa la API de Cloudflare (`api.cloudflare.com`, hasta 300 MB por objeto) con el token de R2 como
+Bearer. En la nube el proxy inyecta la cabecera `Authorization` con un secreto de red y el código no ve el
+token (el proxy no puede firmar SigV4 fuera de `amazonaws.com`). En local, pon `CLOUDFLARE_API_TOKEN` en
+`.env`, o el par `R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY` para usar el endpoint S3 con firma SigV4.
 
 ## Escribir un guion
 
@@ -68,6 +80,7 @@ Copia `episodios/tumadre-001-has-comido/guion.json` como plantilla.
 | `scripts/lib/tiempos.mjs` | Tiempos de palabras desde la alineación de ElevenLabs y montaje de la línea de tiempo |
 | `scripts/lib/validar.mjs` | Validación del guion contra los modelos |
 | `scripts/preparar.mjs` | Voz + tiempos → `video/public/ep/<id>/episodio.json` |
+| `scripts/lib/r2.mjs`, `scripts/subir.mjs` | Subida a Cloudflare R2 (API de Cloudflare con token inyectado, o S3 con SigV4 en local) |
 | `video/src/logica.ts` | Lógica pura del montaje: línea actual, clips por actor, subtítulos, rótulo, boca |
 | `video/src/Escena3D.tsx` | Escena React Three Fiber: actores, atrezo, luces y cámara por plano |
 | `video/src/Subtitulos.tsx`, `Rotulo.tsx` | Subtítulos palabra a palabra con caja roja y banner rojo |
