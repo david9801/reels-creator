@@ -15,6 +15,7 @@
     "voces": "node --env-file-if-exists=.env scripts/voces.mjs",
     "modelos": ".venv-blender/bin/python blender/characters.py video/public/models && .venv-blender/bin/python blender/sets.py video/public/models",
     "render": "cd video && node tools/render.mjs",
-    "poses": "cd video && node tools/poses.mjs"
+    "poses": "cd video && node tools/poses.mjs",
+    "subir": "node --env-file-if-exists=.env scripts/subir.mjs"
   }
 }
