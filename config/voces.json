@@ -39,16 +39,23 @@
       "speed": 1.05
     },
     "narrador": {
-      "id": "PENDIENTE",
-      "nombre": "narrador seco, español de España"
+      "id": "5egO01tkUjEzu7xSSE8M",
+      "nombre": "Carmelo: narrador seco, español de España"
     },
     "alex": {
-      "id": "PENDIENTE",
-      "nombre": "hombre 25-30, español, tono pedante"
+      "id": "HMCmDsbKeaSZp5LMOYKR",
+      "nombre": "Johnny: burlón y pedante, español de España",
+      "ajustes": {
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "style": 0.35,
+        "use_speaker_boost": true,
+        "speed": 1.05
+      }
     },
     "tu": {
-      "id": "PENDIENTE",
-      "nombre": "hombre 25-30, español"
+      "id": "7QQzpAyzlKTVrRzQJmTE",
+      "nombre": "Dani: joven, casual, español de España"
     }
   }
 }

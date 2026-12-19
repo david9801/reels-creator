@@ -474,38 +474,38 @@
    "escena": "salon",
    "plano": "general",
    "rotulo": "SÁBADO, 21:00",
-   "audio": null,
+   "audio": "audio/00-narrador.mp3",
    "inicio": 0.35,
-   "fin": 2.89,
+   "fin": 3.301837,
    "palabras": [
     {
      "texto": "Todos",
-     "inicio": 0.35,
-     "fin": 0.77,
+     "inicio": 0.431,
+     "fin": 0.849,
      "clave": false
     },
     {
      "texto": "tenemos",
-     "inicio": 0.8,
-     "fin": 1.38,
+     "inicio": 0.9189999999999999,
+     "fin": 1.4180000000000001,
      "clave": false
     },
     {
      "texto": "un",
-     "inicio": 1.4100000000000001,
-     "fin": 1.67,
+     "inicio": 1.5339999999999998,
+     "fin": 1.6149999999999998,
      "clave": false
     },
     {
      "texto": "amigo",
-     "inicio": 1.7000000000000002,
-     "fin": 2.2800000000000002,
+     "inicio": 1.662,
+     "fin": 2.022,
      "clave": false
     },
     {
      "texto": "latero.",
-     "inicio": 2.31,
-     "fin": 2.89,
+     "inicio": 2.068,
+     "fin": 2.672,
      "clave": true
     }
    ]
@@ -516,44 +516,44 @@
    "clave": "bolsa",
    "escena": "salon",
    "plano": "david",
-   "audio": null,
-   "inicio": 3.1700000000000004,
-   "fin": 5.870000000000001,
+   "audio": "audio/01-narrador.mp3",
+   "inicio": 3.5818369999999997,
+   "fin": 6.585919,
    "palabras": [
     {
      "texto": "Tú",
-     "inicio": 3.1700000000000004,
-     "fin": 3.4300000000000006,
+     "inicio": 3.604837,
+     "fin": 3.813837,
      "clave": false
     },
     {
      "texto": "pones",
-     "inicio": 3.4600000000000004,
-     "fin": 3.8800000000000003,
+     "inicio": 3.894837,
+     "fin": 4.266837,
      "clave": false
     },
     {
      "texto": "patatas",
-     "inicio": 3.9100000000000006,
-     "fin": 4.49,
+     "inicio": 4.336837,
+     "fin": 4.742837,
      "clave": false
     },
     {
      "texto": "fritas.",
-     "inicio": 4.5200000000000005,
-     "fin": 4.94,
+     "inicio": 4.800837,
+     "fin": 5.4628369999999995,
      "clave": false
     },
     {
      "texto": "De",
-     "inicio": 5.16,
-     "fin": 5.42,
+     "inicio": 5.624836999999999,
+     "fin": 5.740836999999999,
      "clave": false
     },
     {
      "texto": "bolsa.",
-     "inicio": 5.450000000000001,
-     "fin": 5.870000000000001,
+     "inicio": 5.799837,
+     "fin": 6.425837,
      "clave": true
     }
    ]
@@ -564,38 +564,38 @@
    "clave": "esto",
    "escena": "salon",
    "plano": "alex",
-   "audio": null,
-   "inicio": 6.15,
-   "fin": 7.73,
+   "audio": "audio/02-alex.mp3",
+   "inicio": 6.865919,
+   "fin": 8.198164,
    "palabras": [
     {
      "texto": "¿Esto",
-     "inicio": 6.15,
-     "fin": 6.57,
+     "inicio": 6.911919,
+     "fin": 7.225919,
      "clave": true
     },
     {
      "texto": "es",
-     "inicio": 6.6000000000000005,
-     "fin": 6.86,
+     "inicio": 7.248919,
+     "fin": 7.295919,
      "clave": false
     },
     {
      "texto": "lo",
-     "inicio": 6.890000000000001,
-     "fin": 7.15,
+     "inicio": 7.341919,
+     "fin": 7.411919,
      "clave": false
     },
     {
      "texto": "que",
-     "inicio": 7.180000000000001,
-     "fin": 7.44,
+     "inicio": 7.4579189999999995,
+     "fin": 7.527919,
      "clave": false
     },
     {
      "texto": "hay?",
-     "inicio": 7.470000000000001,
-     "fin": 7.73,
+     "inicio": 7.562919,
+     "fin": 7.898918999999999,
      "clave": false
     }
    ]
@@ -606,32 +606,32 @@
    "clave": "traído",
    "escena": "salon",
    "plano": "alex",
-   "audio": null,
-   "inicio": 8.010000000000002,
-   "fin": 9.970000000000002,
+   "audio": "audio/03-alex.mp3",
+   "inicio": 8.478164,
+   "fin": 10.332858,
    "palabras": [
     {
      "texto": "Tranquilo,",
-     "inicio": 8.010000000000002,
-     "fin": 8.590000000000002,
+     "inicio": 8.490164,
+     "fin": 9.233164,
      "clave": false
     },
     {
      "texto": "he",
-     "inicio": 8.810000000000002,
-     "fin": 9.070000000000002,
+     "inicio": 9.349164,
+     "fin": 9.430164,
      "clave": false
     },
     {
      "texto": "traído",
-     "inicio": 9.100000000000001,
-     "fin": 9.520000000000001,
+     "inicio": 9.500164,
+     "fin": 9.848164,
      "clave": true
     },
     {
      "texto": "algo.",
-     "inicio": 9.55,
-     "fin": 9.970000000000002,
+     "inicio": 9.894164,
+     "fin": 10.208164,
      "clave": false
     }
    ]
@@ -642,38 +642,38 @@
    "clave": "lata",
    "escena": "salon",
    "plano": "alex",
-   "audio": null,
-   "inicio": 10.250000000000002,
-   "fin": 13.170000000000002,
+   "audio": "audio/04-narrador.mp3",
+   "inicio": 10.612858,
+   "fin": 15.393266,
    "palabras": [
     {
      "texto": "Saca",
-     "inicio": 10.250000000000002,
-     "fin": 10.670000000000002,
+     "inicio": 10.635857999999999,
+     "fin": 11.076858,
      "clave": false
     },
     {
      "texto": "una",
-     "inicio": 10.700000000000001,
-     "fin": 11.120000000000001,
+     "inicio": 11.192858,
+     "fin": 11.378858,
      "clave": false
     },
     {
      "texto": "lata.",
-     "inicio": 11.150000000000002,
-     "fin": 11.570000000000002,
+     "inicio": 11.425858,
+     "fin": 11.994857999999999,
      "clave": true
     },
     {
      "texto": "Pequeña.",
-     "inicio": 11.790000000000003,
-     "fin": 12.370000000000001,
+     "inicio": 12.481857999999999,
+     "fin": 13.306857999999998,
      "clave": false
     },
     {
      "texto": "Dorada.",
-     "inicio": 12.590000000000002,
-     "fin": 13.170000000000002,
+     "inicio": 13.886858,
+     "fin": 14.652857999999998,
      "clave": false
     }
    ]
@@ -684,44 +684,44 @@
    "clave": "mejillones",
    "escena": "salon",
    "plano": "alex",
-   "audio": null,
-   "inicio": 13.450000000000003,
-   "fin": 16.310000000000002,
+   "audio": "audio/05-alex.mp3",
+   "inicio": 15.673266,
+   "fin": 18.49449,
    "palabras": [
     {
      "texto": "Mejillones",
-     "inicio": 13.450000000000003,
-     "fin": 14.190000000000003,
+     "inicio": 15.708266,
+     "fin": 16.381266,
      "clave": true
     },
     {
      "texto": "en",
-     "inicio": 14.220000000000002,
-     "fin": 14.480000000000002,
+     "inicio": 16.451266,
+     "fin": 16.497266,
      "clave": false
     },
     {
      "texto": "escabeche.",
-     "inicio": 14.510000000000003,
-     "fin": 15.250000000000004,
+     "inicio": 16.555266,
+     "fin": 17.275266,
      "clave": false
     },
     {
      "texto": "De",
-     "inicio": 15.470000000000002,
-     "fin": 15.730000000000004,
+     "inicio": 17.507266,
+     "fin": 17.612265999999998,
      "clave": false
     },
     {
      "texto": "la",
-     "inicio": 15.760000000000003,
-     "fin": 16.020000000000003,
+     "inicio": 17.658266,
+     "fin": 17.728266,
      "clave": false
     },
     {
      "texto": "ría.",
-     "inicio": 16.050000000000004,
-     "fin": 16.310000000000002,
+     "inicio": 17.798265999999998,
+     "fin": 18.239266,
      "clave": false
     }
    ]
@@ -732,26 +732,26 @@
    "clave": "seis",
    "escena": "salon",
    "plano": "alex",
-   "audio": null,
-   "inicio": 16.590000000000003,
-   "fin": 17.940000000000005,
+   "audio": "audio/06-alex.mp3",
+   "inicio": 18.77449,
+   "fin": 21.047143,
    "palabras": [
     {
      "texto": "Seis",
-     "inicio": 16.590000000000003,
-     "fin": 16.850000000000005,
+     "inicio": 18.79749,
+     "fin": 19.11149,
      "clave": true
     },
     {
      "texto": "piezas.",
-     "inicio": 16.880000000000003,
-     "fin": 17.300000000000004,
+     "inicio": 19.15749,
+     "fin": 19.85449,
      "clave": false
     },
     {
      "texto": "Grandes.",
-     "inicio": 17.520000000000003,
-     "fin": 17.940000000000005,
+     "inicio": 20.05149,
+     "fin": 20.86449,
      "clave": false
     }
    ]
@@ -762,56 +762,56 @@
    "clave": "Rolex",
    "escena": "salon",
    "plano": "general",
-   "audio": null,
-   "inicio": 18.220000000000002,
-   "fin": 21.310000000000002,
+   "audio": "audio/07-narrador.mp3",
+   "inicio": 21.327143,
+   "fin": 24.096123,
    "palabras": [
     {
      "texto": "Te",
-     "inicio": 18.220000000000002,
-     "fin": 18.480000000000004,
+     "inicio": 21.362143,
+     "fin": 21.478143,
      "clave": false
     },
     {
      "texto": "la",
-     "inicio": 18.51,
-     "fin": 18.770000000000003,
+     "inicio": 21.524143,
+     "fin": 21.582143,
      "clave": false
     },
     {
      "texto": "enseña",
-     "inicio": 18.800000000000004,
-     "fin": 19.380000000000003,
+     "inicio": 21.606143,
+     "fin": 22.024143,
      "clave": false
     },
     {
      "texto": "como",
-     "inicio": 19.410000000000004,
-     "fin": 19.830000000000002,
+     "inicio": 22.070142999999998,
+     "fin": 22.256142999999998,
      "clave": false
     },
     {
      "texto": "si",
-     "inicio": 19.860000000000003,
-     "fin": 20.12,
+     "inicio": 22.291142999999998,
+     "fin": 22.372143,
      "clave": false
     },
     {
      "texto": "fuera",
-     "inicio": 20.150000000000002,
-     "fin": 20.570000000000004,
+     "inicio": 22.430143,
+     "fin": 22.674143,
      "clave": false
     },
     {
      "texto": "un",
-     "inicio": 20.6,
-     "fin": 20.860000000000003,
+     "inicio": 22.732143,
+     "fin": 22.790143,
      "clave": false
     },
     {
      "texto": "Rolex.",
-     "inicio": 20.890000000000004,
-     "fin": 21.310000000000002,
+     "inicio": 22.871143,
+     "fin": 23.486143,
      "clave": true
     }
    ]
@@ -822,26 +822,26 @@
    "clave": "mejillones",
    "escena": "salon",
    "plano": "david",
-   "audio": null,
-   "inicio": 21.590000000000003,
-   "fin": 23.260000000000005,
+   "audio": "audio/08-david.mp3",
+   "inicio": 24.376123,
+   "fin": 25.865103,
    "palabras": [
     {
      "texto": "Álex,",
-     "inicio": 21.590000000000003,
-     "fin": 22.010000000000005,
+     "inicio": 24.399123,
+     "fin": 24.736123,
      "clave": false
     },
     {
      "texto": "son",
-     "inicio": 22.230000000000004,
-     "fin": 22.490000000000002,
+     "inicio": 24.817123,
+     "fin": 25.003123,
      "clave": false
     },
     {
      "texto": "mejillones.",
-     "inicio": 22.520000000000003,
-     "fin": 23.260000000000005,
+     "inicio": 25.049123,
+     "fin": 25.676123,
      "clave": true
     }
    ]
@@ -852,32 +852,32 @@
    "clave": "Arousa",
    "escena": "salon",
    "plano": "alex",
-   "audio": null,
-   "inicio": 23.540000000000003,
-   "fin": 25.180000000000003,
+   "audio": "audio/09-alex.mp3",
+   "inicio": 26.145103,
+   "fin": 27.581837999999998,
    "palabras": [
     {
      "texto": "Son",
-     "inicio": 23.540000000000003,
-     "fin": 23.800000000000004,
+     "inicio": 26.168103,
+     "fin": 26.342102999999998,
      "clave": false
     },
     {
      "texto": "de",
-     "inicio": 23.830000000000002,
-     "fin": 24.090000000000003,
+     "inicio": 26.377102999999998,
+     "fin": 26.435102999999998,
      "clave": false
     },
     {
      "texto": "Arousa,",
-     "inicio": 24.120000000000005,
-     "fin": 24.700000000000003,
+     "inicio": 26.470102999999998,
+     "fin": 26.923102999999998,
      "clave": true
     },
     {
      "texto": "tío.",
-     "inicio": 24.92,
-     "fin": 25.180000000000003,
+     "inicio": 26.946102999999997,
+     "fin": 27.364103,
      "clave": false
     }
    ]
@@ -889,50 +889,50 @@
    "escena": "despensa",
    "plano": "general",
    "rotulo": "MARTES, 19:00",
-   "audio": null,
-   "inicio": 25.96,
-   "fin": 28.6,
+   "audio": "audio/10-narrador.mp3",
+   "inicio": 28.361838,
+   "fin": 30.634490999999997,
    "palabras": [
     {
      "texto": "El",
-     "inicio": 25.96,
-     "fin": 26.220000000000002,
+     "inicio": 28.407837999999998,
+     "fin": 28.593837999999998,
      "clave": false
     },
     {
      "texto": "martes",
-     "inicio": 26.25,
-     "fin": 26.67,
+     "inicio": 28.674837999999998,
+     "fin": 29.058837999999998,
      "clave": false
     },
     {
      "texto": "te",
-     "inicio": 26.7,
-     "fin": 26.96,
+     "inicio": 29.104837999999997,
+     "fin": 29.174837999999998,
      "clave": false
     },
     {
      "texto": "invita",
-     "inicio": 26.990000000000002,
-     "fin": 27.57,
+     "inicio": 29.209837999999998,
+     "fin": 29.557838,
      "clave": false
     },
     {
      "texto": "a",
-     "inicio": 27.6,
-     "fin": 27.86,
+     "inicio": 29.603838,
+     "fin": 29.626838,
      "clave": false
     },
     {
      "texto": "su",
-     "inicio": 27.89,
-     "fin": 28.150000000000002,
+     "inicio": 29.661838,
+     "fin": 29.789838,
      "clave": false
     },
     {
      "texto": "casa.",
-     "inicio": 28.18,
-     "fin": 28.6,
+     "inicio": 29.847838,
+     "fin": 30.323838,
      "clave": true
     }
    ]
@@ -943,32 +943,32 @@
    "clave": "despacio",
    "escena": "despensa",
    "plano": "alex",
-   "audio": null,
-   "inicio": 28.880000000000003,
-   "fin": 31.000000000000004,
+   "audio": "audio/11-narrador.mp3",
+   "inicio": 30.914490999999998,
+   "fin": 34.493266999999996,
    "palabras": [
     {
      "texto": "Abre",
-     "inicio": 28.880000000000003,
-     "fin": 29.300000000000004,
+     "inicio": 30.937490999999998,
+     "fin": 31.262490999999997,
      "clave": false
     },
     {
      "texto": "la",
-     "inicio": 29.330000000000002,
-     "fin": 29.590000000000003,
+     "inicio": 31.309490999999998,
+     "fin": 31.390490999999997,
      "clave": false
     },
     {
      "texto": "despensa.",
-     "inicio": 29.62,
-     "fin": 30.200000000000003,
+     "inicio": 31.448490999999997,
+     "fin": 32.238490999999996,
      "clave": false
     },
     {
      "texto": "Despacio.",
-     "inicio": 30.42,
-     "fin": 31.000000000000004,
+     "inicio": 32.899491,
+     "fin": 33.782491,
      "clave": true
     }
    ]
@@ -979,38 +979,38 @@
    "clave": "limitada",
    "escena": "despensa",
    "plano": "alex",
-   "audio": null,
-   "inicio": 31.28,
-   "fin": 34.33,
+   "audio": "audio/12-alex.mp3",
+   "inicio": 34.773267,
+   "fin": 37.281022,
    "palabras": [
     {
      "texto": "Ventresca",
-     "inicio": 31.28,
-     "fin": 31.86,
+     "inicio": 34.819266999999996,
+     "fin": 35.365266999999996,
      "clave": false
     },
     {
      "texto": "de",
-     "inicio": 31.89,
-     "fin": 32.15,
+     "inicio": 35.412267,
+     "fin": 35.481266999999995,
      "clave": false
     },
     {
      "texto": "bonito.",
-     "inicio": 32.18,
-     "fin": 32.76,
+     "inicio": 35.516267,
+     "fin": 35.992267,
      "clave": false
     },
     {
      "texto": "Edición",
-     "inicio": 32.980000000000004,
-     "fin": 33.56,
+     "inicio": 36.027266999999995,
+     "fin": 36.561266999999994,
      "clave": false
     },
     {
      "texto": "limitada.",
-     "inicio": 33.59,
-     "fin": 34.33,
+     "inicio": 36.631266999999994,
+     "fin": 37.188266999999996,
      "clave": true
     }
    ]
@@ -1021,20 +1021,20 @@
    "clave": "catorce",
    "escena": "despensa",
    "plano": "david",
-   "audio": null,
-   "inicio": 34.61,
-   "fin": 35.64,
+   "audio": "audio/13-narrador.mp3",
+   "inicio": 37.561021999999994,
+   "fin": 39.23285899999999,
    "palabras": [
     {
      "texto": "Catorce",
-     "inicio": 34.61,
-     "fin": 35.19,
+     "inicio": 37.60702199999999,
+     "fin": 38.21102199999999,
      "clave": true
     },
     {
      "texto": "euros.",
-     "inicio": 35.22,
-     "fin": 35.64,
+     "inicio": 38.234021999999996,
+     "fin": 38.850021999999996,
      "clave": false
     }
    ]
@@ -1045,38 +1045,38 @@
    "clave": "kilo",
    "escena": "despensa",
    "plano": "general",
-   "audio": null,
-   "inicio": 35.92,
-   "fin": 37.85,
+   "audio": "audio/14-narrador.mp3",
+   "inicio": 39.51285899999999,
+   "fin": 41.86387899999999,
    "palabras": [
     {
      "texto": "La",
-     "inicio": 35.92,
-     "fin": 36.18,
+     "inicio": 39.55885899999999,
+     "fin": 39.69885899999999,
      "clave": false
     },
     {
      "texto": "lata.",
-     "inicio": 36.21,
-     "fin": 36.63,
+     "inicio": 39.75685899999999,
+     "fin": 40.30185899999999,
      "clave": false
     },
     {
      "texto": "No",
-     "inicio": 36.85,
-     "fin": 37.11,
+     "inicio": 40.569858999999994,
+     "fin": 40.80185899999999,
      "clave": false
     },
     {
      "texto": "el",
-     "inicio": 37.14,
-     "fin": 37.4,
+     "inicio": 40.85985899999999,
+     "fin": 40.96385899999999,
      "clave": false
     },
     {
      "texto": "kilo.",
-     "inicio": 37.43,
-     "fin": 37.85,
+     "inicio": 41.05685899999999,
+     "fin": 41.56785899999999,
      "clave": true
     }
    ]
@@ -1087,26 +1087,26 @@
    "clave": "inversión",
    "escena": "despensa",
    "plano": "alex",
-   "audio": null,
-   "inicio": 38.13,
-   "fin": 39.45,
+   "audio": "audio/15-alex.mp3",
+   "inicio": 42.14387899999999,
+   "fin": 43.34551199999999,
    "palabras": [
     {
      "texto": "Es",
-     "inicio": 38.13,
-     "fin": 38.39,
+     "inicio": 42.166878999999994,
+     "fin": 42.340878999999994,
      "clave": false
     },
     {
      "texto": "una",
-     "inicio": 38.42,
-     "fin": 38.84,
+     "inicio": 42.410878999999994,
+     "fin": 42.526878999999994,
      "clave": false
     },
     {
      "texto": "inversión.",
-     "inicio": 38.870000000000005,
-     "fin": 39.45,
+     "inicio": 42.57387899999999,
+     "fin": 43.23487899999999,
      "clave": true
     }
    ]
@@ -1117,20 +1117,20 @@
    "clave": "qué",
    "escena": "despensa",
    "plano": "david",
-   "audio": null,
-   "inicio": 39.730000000000004,
-   "fin": 40.28,
+   "audio": "audio/16-david.mp3",
+   "inicio": 43.62551199999999,
+   "fin": 44.069593999999995,
    "palabras": [
     {
      "texto": "¿En",
-     "inicio": 39.730000000000004,
-     "fin": 39.99,
+     "inicio": 43.67151199999999,
+     "fin": 43.78851199999999,
      "clave": false
     },
     {
      "texto": "qué?",
-     "inicio": 40.02,
-     "fin": 40.28,
+     "inicio": 43.84651199999999,
+     "fin": 44.020512,
      "clave": true
     }
    ]
@@ -1141,32 +1141,32 @@
    "clave": "vida",
    "escena": "despensa",
    "plano": "alex",
-   "audio": null,
-   "inicio": 40.56,
-   "fin": 42.17,
+   "audio": "audio/17-alex.mp3",
+   "inicio": 44.349593999999996,
+   "fin": 45.864695999999995,
    "palabras": [
     {
      "texto": "En",
-     "inicio": 40.56,
-     "fin": 40.82,
+     "inicio": 44.38459399999999,
+     "fin": 44.51259399999999,
      "clave": false
     },
     {
      "texto": "calidad",
-     "inicio": 40.85,
-     "fin": 41.43,
+     "inicio": 44.57059399999999,
+     "fin": 44.929593999999994,
      "clave": false
     },
     {
      "texto": "de",
-     "inicio": 41.46,
-     "fin": 41.72,
+     "inicio": 44.964594,
+     "fin": 45.034594,
      "clave": false
     },
     {
      "texto": "vida.",
-     "inicio": 41.75,
-     "fin": 42.17,
+     "inicio": 45.069593999999995,
+     "fin": 45.522594,
      "clave": true
     }
    ]
@@ -1177,50 +1177,50 @@
    "clave": "foto",
    "escena": "foto",
    "plano": "general",
-   "audio": null,
-   "inicio": 42.45,
-   "fin": 45.6,
+   "audio": "audio/18-narrador.mp3",
+   "inicio": 46.144695999999996,
+   "fin": 50.272043,
    "palabras": [
     {
      "texto": "Antes",
-     "inicio": 42.45,
-     "fin": 42.870000000000005,
+     "inicio": 46.17969599999999,
+     "fin": 46.724695999999994,
      "clave": false
     },
     {
      "texto": "de",
-     "inicio": 42.900000000000006,
-     "fin": 43.160000000000004,
+     "inicio": 46.794695999999995,
+     "fin": 46.864695999999995,
      "clave": false
     },
     {
      "texto": "abrirla,",
-     "inicio": 43.190000000000005,
-     "fin": 43.77,
+     "inicio": 46.933696,
+     "fin": 47.769695999999996,
      "clave": false
     },
     {
      "texto": "le",
-     "inicio": 43.99,
-     "fin": 44.25,
+     "inicio": 48.129695999999996,
+     "fin": 48.257695999999996,
      "clave": false
     },
     {
      "texto": "hace",
-     "inicio": 44.28,
-     "fin": 44.7,
+     "inicio": 48.303695999999995,
+     "fin": 48.536696,
      "clave": false
     },
     {
      "texto": "una",
-     "inicio": 44.730000000000004,
-     "fin": 45.150000000000006,
+     "inicio": 48.617695999999995,
+     "fin": 48.791695999999995,
      "clave": false
     },
     {
      "texto": "foto.",
-     "inicio": 45.18000000000001,
-     "fin": 45.6,
+     "inicio": 48.849695999999994,
+     "fin": 49.453695999999994,
      "clave": true
     }
    ]
@@ -1231,26 +1231,26 @@
    "clave": "natural",
    "escena": "foto",
    "plano": "alex",
-   "audio": null,
-   "inicio": 45.88,
-   "fin": 47.040000000000006,
+   "audio": "audio/19-narrador.mp3",
+   "inicio": 50.552043,
+   "fin": 52.537349,
    "palabras": [
     {
      "texto": "Con",
-     "inicio": 45.88,
-     "fin": 46.14,
+     "inicio": 50.575043,
+     "fin": 50.773042999999994,
      "clave": false
     },
     {
      "texto": "luz",
-     "inicio": 46.17,
-     "fin": 46.43,
+     "inicio": 50.854043,
+     "fin": 51.132042999999996,
      "clave": false
     },
     {
      "texto": "natural.",
-     "inicio": 46.46,
-     "fin": 47.040000000000006,
+     "inicio": 51.202042999999996,
+     "fin": 51.922042999999995,
      "clave": true
     }
    ]
@@ -1261,44 +1261,44 @@
    "clave": "hashtag",
    "escena": "foto",
    "plano": "alex",
-   "audio": null,
-   "inicio": 47.32,
-   "fin": 49.35,
+   "audio": "audio/20-narrador.mp3",
+   "inicio": 52.817349,
+   "fin": 55.142247,
    "palabras": [
     {
      "texto": "Y",
-     "inicio": 47.32,
-     "fin": 47.58,
+     "inicio": 52.840349,
+     "fin": 52.933349,
      "clave": false
     },
     {
      "texto": "la",
-     "inicio": 47.61,
-     "fin": 47.87,
+     "inicio": 53.026349,
+     "fin": 53.107349,
      "clave": false
     },
     {
      "texto": "sube",
-     "inicio": 47.9,
-     "fin": 48.32,
+     "inicio": 53.177349,
+     "fin": 53.456349,
      "clave": false
     },
     {
      "texto": "con",
-     "inicio": 48.35,
-     "fin": 48.61,
+     "inicio": 53.502349,
+     "fin": 53.641349,
      "clave": false
     },
     {
      "texto": "un",
-     "inicio": 48.64,
-     "fin": 48.9,
+     "inicio": 53.699349,
+     "fin": 53.769349,
      "clave": false
     },
     {
      "texto": "hashtag.",
-     "inicio": 48.93,
-     "fin": 49.35,
+     "inicio": 53.862349,
+     "fin": 54.489349,
      "clave": true
     }
    ]
@@ -1310,26 +1310,26 @@
    "escena": "cumple",
    "plano": "general",
    "rotulo": "VIERNES · TU CUMPLE",
-   "audio": null,
-   "inicio": 50.13,
-   "fin": 51.290000000000006,
+   "audio": "audio/21-narrador.mp3",
+   "inicio": 55.922247,
+   "fin": 57.829186,
    "palabras": [
     {
      "texto": "Es",
-     "inicio": 50.13,
-     "fin": 50.39,
+     "inicio": 55.968247,
+     "fin": 56.201247,
      "clave": false
     },
     {
      "texto": "tu",
-     "inicio": 50.42,
-     "fin": 50.68,
+     "inicio": 56.259247,
+     "fin": 56.340247,
      "clave": false
     },
     {
      "texto": "cumpleaños.",
-     "inicio": 50.71,
-     "fin": 51.290000000000006,
+     "inicio": 56.398247,
+     "fin": 57.455247,
      "clave": true
     }
    ]
@@ -1340,32 +1340,32 @@
    "clave": "regalo",
    "escena": "cumple",
    "plano": "general",
-   "audio": null,
-   "inicio": 51.57,
-   "fin": 53.18,
+   "audio": "audio/22-narrador.mp3",
+   "inicio": 58.109186,
+   "fin": 60.381839,
    "palabras": [
     {
      "texto": "Llega",
-     "inicio": 51.57,
-     "fin": 51.99,
+     "inicio": 58.132186000000004,
+     "fin": 58.608186,
      "clave": false
     },
     {
      "texto": "con",
-     "inicio": 52.02,
-     "fin": 52.28,
+     "inicio": 58.678186000000004,
+     "fin": 58.840186,
      "clave": false
     },
     {
      "texto": "un",
-     "inicio": 52.31,
-     "fin": 52.57,
+     "inicio": 58.922186,
+     "fin": 59.003186,
      "clave": false
     },
     {
      "texto": "regalo.",
-     "inicio": 52.6,
-     "fin": 53.18,
+     "inicio": 59.119186,
+     "fin": 59.734186,
      "clave": true
     }
    ]
@@ -1376,26 +1376,26 @@
    "clave": "cuidado",
    "escena": "cumple",
    "plano": "alex",
-   "audio": null,
-   "inicio": 53.46,
-   "fin": 54.94,
+   "audio": "audio/23-alex.mp3",
+   "inicio": 60.661839,
+   "fin": 61.863472,
    "palabras": [
     {
      "texto": "Ábrelo",
-     "inicio": 53.46,
-     "fin": 54.04,
+     "inicio": 60.707839,
+     "fin": 61.056839000000004,
      "clave": false
     },
     {
      "texto": "con",
-     "inicio": 54.07,
-     "fin": 54.33,
+     "inicio": 61.091839,
+     "fin": 61.195839,
      "clave": false
     },
     {
      "texto": "cuidado.",
-     "inicio": 54.36,
-     "fin": 54.94,
+     "inicio": 61.230839,
+     "fin": 61.752839,
      "clave": true
     }
    ]
@@ -1406,32 +1406,32 @@
    "clave": "anchoas",
    "escena": "cumple",
    "plano": "david",
-   "audio": null,
-   "inicio": 55.22,
-   "fin": 56.99,
+   "audio": "audio/24-narrador.mp3",
+   "inicio": 62.143472,
+   "fin": 64.311635,
    "palabras": [
     {
      "texto": "Son",
-     "inicio": 55.22,
-     "fin": 55.48,
+     "inicio": 62.178472,
+     "fin": 62.387472,
      "clave": false
     },
     {
      "texto": "anchoas",
-     "inicio": 55.51,
-     "fin": 55.93,
+     "inicio": 62.456472000000005,
+     "fin": 62.944472000000005,
      "clave": true
     },
     {
      "texto": "del",
-     "inicio": 55.96,
-     "fin": 56.22,
+     "inicio": 62.991472,
+     "fin": 63.107472,
      "clave": false
     },
     {
      "texto": "Cantábrico.",
-     "inicio": 56.25,
-     "fin": 56.99,
+     "inicio": 63.176472000000004,
+     "fin": 64.047472,
      "clave": false
     }
    ]
@@ -1442,20 +1442,20 @@
    "clave": "una",
    "escena": "cumple",
    "plano": "david",
-   "audio": null,
-   "inicio": 57.269999999999996,
-   "fin": 58.13999999999999,
+   "audio": "audio/25-narrador.mp3",
+   "inicio": 64.591635,
+   "fin": 66.158982,
    "palabras": [
     {
      "texto": "Una",
-     "inicio": 57.269999999999996,
-     "fin": 57.69,
+     "inicio": 64.61463499999999,
+     "fin": 64.893635,
      "clave": true
     },
     {
      "texto": "lata.",
-     "inicio": 57.72,
-     "fin": 58.13999999999999,
+     "inicio": 64.951635,
+     "fin": 65.520635,
      "clave": false
     }
    ]
@@ -1466,38 +1466,38 @@
    "clave": "cero",
    "escena": "cumple",
    "plano": "alex",
-   "audio": null,
-   "inicio": 58.419999999999995,
-   "fin": 60.349999999999994,
+   "audio": "audio/26-alex.mp3",
+   "inicio": 66.438982,
+   "fin": 68.76388,
    "palabras": [
     {
      "texto": "Doble",
-     "inicio": 58.419999999999995,
-     "fin": 58.839999999999996,
+     "inicio": 66.484982,
+     "fin": 66.914982,
      "clave": false
     },
     {
      "texto": "cero.",
-     "inicio": 58.87,
-     "fin": 59.28999999999999,
+     "inicio": 66.960982,
+     "fin": 67.286982,
      "clave": true
     },
     {
      "texto": "Cien",
-     "inicio": 59.51,
-     "fin": 59.769999999999996,
+     "inicio": 67.30998199999999,
+     "fin": 67.611982,
      "clave": false
     },
     {
      "texto": "por",
-     "inicio": 59.8,
-     "fin": 60.059999999999995,
+     "inicio": 67.703982,
+     "fin": 67.878982,
      "clave": false
     },
     {
      "texto": "cien.",
-     "inicio": 60.089999999999996,
-     "fin": 60.349999999999994,
+     "inicio": 67.947982,
+     "fin": 68.423982,
      "clave": false
     }
    ]
@@ -1508,38 +1508,38 @@
    "clave": "degustan",
    "escena": "cumple",
    "plano": "alex",
-   "audio": null,
-   "inicio": 60.629999999999995,
-   "fin": 62.72,
+   "audio": "audio/27-alex.mp3",
+   "inicio": 69.04388,
+   "fin": 71.734492,
    "palabras": [
     {
      "texto": "No",
-     "inicio": 60.629999999999995,
-     "fin": 60.88999999999999,
+     "inicio": 69.08988000000001,
+     "fin": 69.22988000000001,
      "clave": false
     },
     {
      "texto": "se",
-     "inicio": 60.919999999999995,
-     "fin": 61.17999999999999,
+     "inicio": 69.27588,
+     "fin": 69.35688,
      "clave": false
     },
     {
      "texto": "comen.",
-     "inicio": 61.209999999999994,
-     "fin": 61.629999999999995,
+     "inicio": 69.41588,
+     "fin": 69.83288,
      "clave": false
     },
     {
      "texto": "Se",
-     "inicio": 61.849999999999994,
-     "fin": 62.10999999999999,
+     "inicio": 69.87988,
+     "fin": 70.00788,
      "clave": false
     },
     {
      "texto": "degustan.",
-     "inicio": 62.13999999999999,
-     "fin": 62.72,
+     "inicio": 70.05388,
+     "fin": 70.75088,
      "clave": true
     }
    ]
@@ -1550,32 +1550,32 @@
    "clave": "abro",
    "escena": "cumple",
    "plano": "david",
-   "audio": null,
-   "inicio": 62.99999999999999,
-   "fin": 64.63999999999999,
+   "audio": "audio/28-david.mp3",
+   "inicio": 72.014492,
+   "fin": 73.26837,
    "palabras": [
     {
      "texto": "Vale,",
-     "inicio": 62.99999999999999,
-     "fin": 63.419999999999995,
+     "inicio": 72.049492,
+     "fin": 72.293492,
      "clave": false
     },
     {
      "texto": "pues",
-     "inicio": 63.63999999999999,
-     "fin": 63.89999999999999,
+     "inicio": 72.31649200000001,
+     "fin": 72.502492,
      "clave": false
     },
     {
      "texto": "las",
-     "inicio": 63.92999999999999,
-     "fin": 64.19,
+     "inicio": 72.583492,
+     "fin": 72.711492,
      "clave": false
     },
     {
      "texto": "abro.",
-     "inicio": 64.22,
-     "fin": 64.63999999999999,
+     "inicio": 72.78049200000001,
+     "fin": 73.105492,
      "clave": true
     }
    ]
@@ -1586,32 +1586,32 @@
    "clave": "atemperar",
    "escena": "cumple",
    "plano": "alex",
-   "audio": null,
-   "inicio": 64.91999999999999,
-   "fin": 67.03999999999999,
+   "audio": "audio/29-alex.mp3",
+   "inicio": 73.54837,
+   "fin": 75.87326800000001,
    "palabras": [
     {
      "texto": "¡Quieto!",
-     "inicio": 64.91999999999999,
-     "fin": 65.33999999999999,
+     "inicio": 73.57137,
+     "fin": 74.24537000000001,
      "clave": false
     },
     {
      "texto": "Tienen",
-     "inicio": 65.55999999999999,
-     "fin": 65.97999999999999,
+     "inicio": 74.47737000000001,
+     "fin": 74.79037000000001,
      "clave": false
     },
     {
      "texto": "que",
-     "inicio": 66.00999999999999,
-     "fin": 66.26999999999998,
+     "inicio": 74.84837,
+     "fin": 74.91837000000001,
      "clave": false
     },
     {
      "texto": "atemperar.",
-     "inicio": 66.29999999999998,
-     "fin": 67.03999999999999,
+     "inicio": 74.94137,
+     "fin": 75.59137000000001,
      "clave": true
     }
    ]
@@ -1622,38 +1622,38 @@
    "clave": "veinte",
    "escena": "espera",
    "plano": "general",
-   "audio": null,
-   "inicio": 67.32,
-   "fin": 69.86,
+   "audio": "audio/30-narrador.mp3",
+   "inicio": 76.15326800000001,
+   "fin": 79.31408400000001,
    "palabras": [
     {
      "texto": "Veinte",
-     "inicio": 67.32,
-     "fin": 67.74,
+     "inicio": 76.17626800000001,
+     "fin": 76.68726800000002,
      "clave": true
     },
     {
      "texto": "minutos",
-     "inicio": 67.77,
-     "fin": 68.35,
+     "inicio": 76.74526800000001,
+     "fin": 77.268268,
      "clave": false
     },
     {
      "texto": "mirando",
-     "inicio": 68.38,
-     "fin": 68.96,
+     "inicio": 77.34926800000001,
+     "fin": 77.76726800000002,
      "clave": false
     },
     {
      "texto": "una",
-     "inicio": 68.99,
-     "fin": 69.41,
+     "inicio": 77.82526800000001,
+     "fin": 77.976268,
      "clave": false
     },
     {
      "texto": "lata.",
-     "inicio": 69.44,
-     "fin": 69.86,
+     "inicio": 78.02226800000001,
+     "fin": 78.59126800000001,
      "clave": false
     }
    ]
@@ -1665,38 +1665,38 @@
    "escena": "final",
    "plano": "general",
    "rotulo": "MEDIANOCHE",
-   "audio": null,
-   "inicio": 70.63999999999999,
-   "fin": 72.37999999999998,
+   "audio": "audio/31-narrador.mp3",
+   "inicio": 80.09408400000001,
+   "fin": 82.18388000000002,
    "palabras": [
     {
      "texto": "Al",
-     "inicio": 70.63999999999999,
-     "fin": 70.89999999999999,
+     "inicio": 80.10608400000001,
+     "fin": 80.26808400000002,
      "clave": false
     },
     {
      "texto": "final",
-     "inicio": 70.92999999999999,
-     "fin": 71.34999999999998,
+     "inicio": 80.32608400000001,
+     "fin": 80.67408400000001,
      "clave": false
     },
     {
      "texto": "la",
-     "inicio": 71.37999999999998,
-     "fin": 71.63999999999999,
+     "inicio": 80.75608400000002,
+     "fin": 80.86008400000001,
      "clave": false
     },
     {
      "texto": "abre",
-     "inicio": 71.66999999999999,
-     "fin": 72.08999999999999,
+     "inicio": 80.89508400000001,
+     "fin": 81.15108400000001,
      "clave": false
     },
     {
      "texto": "él.",
-     "inicio": 72.11999999999999,
-     "fin": 72.37999999999998,
+     "inicio": 81.185084,
+     "fin": 81.53408400000001,
      "clave": true
     }
    ]
@@ -1707,38 +1707,38 @@
    "clave": "cinco",
    "escena": "final",
    "plano": "alex",
-   "audio": null,
-   "inicio": 72.65999999999998,
-   "fin": 74.39999999999998,
+   "audio": "audio/32-narrador.mp3",
+   "inicio": 82.46388,
+   "fin": 84.91939,
    "palabras": [
     {
      "texto": "Se",
-     "inicio": 72.65999999999998,
-     "fin": 72.91999999999999,
+     "inicio": 82.49888,
+     "fin": 82.67288,
      "clave": false
     },
     {
      "texto": "come",
-     "inicio": 72.94999999999999,
-     "fin": 73.36999999999998,
+     "inicio": 82.74288,
+     "fin": 83.12588000000001,
      "clave": false
     },
     {
      "texto": "cinco",
-     "inicio": 73.39999999999998,
-     "fin": 73.81999999999998,
+     "inicio": 83.16088,
+     "fin": 83.55488,
      "clave": true
     },
     {
      "texto": "de",
-     "inicio": 73.84999999999998,
-     "fin": 74.10999999999999,
+     "inicio": 83.60188000000001,
+     "fin": 83.68288,
      "clave": false
     },
     {
      "texto": "seis.",
-     "inicio": 74.13999999999999,
-     "fin": 74.39999999999998,
+     "inicio": 83.72888,
+     "fin": 84.35588,
      "clave": false
     }
    ]
@@ -1749,38 +1749,38 @@
    "clave": "ti",
    "escena": "final",
    "plano": "alex",
-   "audio": null,
-   "inicio": 74.67999999999998,
-   "fin": 76.57999999999998,
+   "audio": "audio/33-alex.mp3",
+   "inicio": 85.19939000000001,
+   "fin": 86.636125,
    "palabras": [
     {
      "texto": "La",
-     "inicio": 74.67999999999998,
-     "fin": 74.93999999999998,
+     "inicio": 85.21139000000001,
+     "fin": 85.32739000000001,
      "clave": false
     },
     {
      "texto": "última",
-     "inicio": 74.96999999999998,
-     "fin": 75.54999999999998,
+     "inicio": 85.40839000000001,
+     "fin": 85.80339000000001,
      "clave": false
     },
     {
      "texto": "es",
-     "inicio": 75.57999999999998,
-     "fin": 75.83999999999997,
+     "inicio": 85.86139000000001,
+     "fin": 85.97739000000001,
      "clave": false
     },
     {
      "texto": "para",
-     "inicio": 75.86999999999998,
-     "fin": 76.28999999999998,
+     "inicio": 86.03539,
+     "fin": 86.20939000000001,
      "clave": false
     },
     {
      "texto": "ti.",
-     "inicio": 76.31999999999998,
-     "fin": 76.57999999999998,
+     "inicio": 86.25639000000001,
+     "fin": 86.51139,
      "clave": true
     }
    ]
@@ -1791,50 +1791,50 @@
    "clave": "pan",
    "escena": "final",
    "plano": "general",
-   "audio": null,
-   "inicio": 76.85999999999999,
-   "fin": 79.65999999999998,
+   "audio": "audio/34-narrador.mp3",
+   "inicio": 86.91612500000001,
+   "fin": 89.867962,
    "palabras": [
     {
      "texto": "Luego",
-     "inicio": 76.85999999999999,
-     "fin": 77.27999999999999,
+     "inicio": 86.939125,
+     "fin": 87.33412500000001,
      "clave": false
     },
     {
      "texto": "te",
-     "inicio": 77.30999999999999,
-     "fin": 77.56999999999998,
+     "inicio": 87.39212500000001,
+     "fin": 87.47312500000001,
      "clave": false
     },
     {
      "texto": "pregunta",
-     "inicio": 77.59999999999998,
-     "fin": 78.17999999999998,
+     "inicio": 87.52012500000001,
+     "fin": 88.04212500000001,
      "clave": false
     },
     {
      "texto": "si",
-     "inicio": 78.20999999999998,
-     "fin": 78.46999999999998,
+     "inicio": 88.100125,
+     "fin": 88.216125,
      "clave": false
     },
     {
      "texto": "tienes",
-     "inicio": 78.49999999999999,
-     "fin": 78.91999999999999,
+     "inicio": 88.27412500000001,
+     "fin": 88.63412500000001,
      "clave": false
     },
     {
      "texto": "pan",
-     "inicio": 78.94999999999999,
-     "fin": 79.20999999999998,
+     "inicio": 88.704125,
+     "fin": 88.89012500000001,
      "clave": true
     },
     {
      "texto": "bueno.",
-     "inicio": 79.23999999999998,
-     "fin": 79.65999999999998,
+     "inicio": 88.948125,
+     "fin": 89.493125,
      "clave": false
     }
    ]
@@ -1845,32 +1845,32 @@
    "clave": "molde",
    "escena": "pan",
    "plano": "david",
-   "audio": null,
-   "inicio": 79.93999999999998,
-   "fin": 81.38999999999999,
+   "audio": "audio/35-david.mp3",
+   "inicio": 90.147962,
+   "fin": 91.16673800000001,
    "palabras": [
     {
      "texto": "Tengo",
-     "inicio": 79.93999999999998,
-     "fin": 80.35999999999999,
+     "inicio": 90.15996200000001,
+     "fin": 90.43796200000001,
      "clave": false
     },
     {
      "texto": "pan",
-     "inicio": 80.38999999999999,
-     "fin": 80.64999999999998,
+     "inicio": 90.48496200000001,
+     "fin": 90.611962,
      "clave": false
     },
     {
      "texto": "de",
-     "inicio": 80.67999999999998,
-     "fin": 80.93999999999998,
+     "inicio": 90.658962,
+     "fin": 90.71696200000001,
      "clave": false
     },
     {
      "texto": "molde.",
-     "inicio": 80.96999999999998,
-     "fin": 81.38999999999999,
+     "inicio": 90.762962,
+     "fin": 91.07696200000001,
      "clave": true
     }
    ]
@@ -1881,32 +1881,32 @@
    "clave": "puede",
    "escena": "pan",
    "plano": "alex",
-   "audio": null,
-   "inicio": 81.66999999999999,
-   "fin": 83.11999999999999,
+   "audio": "audio/36-alex.mp3",
+   "inicio": 91.44673800000001,
+   "fin": 92.54388100000001,
    "palabras": [
     {
      "texto": "Así",
-     "inicio": 81.66999999999999,
-     "fin": 82.08999999999999,
+     "inicio": 91.49273800000002,
+     "fin": 91.725738,
      "clave": false
     },
     {
      "texto": "no",
-     "inicio": 82.11999999999999,
-     "fin": 82.37999999999998,
+     "inicio": 91.78373800000001,
+     "fin": 91.85273800000002,
      "clave": false
     },
     {
      "texto": "se",
-     "inicio": 82.40999999999998,
-     "fin": 82.66999999999999,
+     "inicio": 91.89973800000001,
+     "fin": 91.98073800000002,
      "clave": false
     },
     {
      "texto": "puede.",
-     "inicio": 82.69999999999999,
-     "fin": 83.11999999999999,
+     "inicio": 92.02673800000001,
+     "fin": 92.44473800000002,
      "clave": true
     }
    ]
@@ -1917,25 +1917,25 @@
    "clave": "feliz",
    "escena": "pan",
    "plano": "general",
-   "audio": null,
-   "inicio": 83.39999999999999,
-   "fin": 84.42999999999999,
+   "audio": "audio/37-narrador.mp3",
+   "inicio": 92.82388100000001,
+   "fin": 94.57408500000001,
    "palabras": [
     {
      "texto": "Feliz",
-     "inicio": 83.39999999999999,
-     "fin": 83.82,
+     "inicio": 92.85888100000001,
+     "fin": 93.26488100000002,
      "clave": true
     },
     {
      "texto": "cumpleaños.",
-     "inicio": 83.85,
-     "fin": 84.42999999999999,
+     "inicio": 93.31188100000001,
+     "fin": 94.28688100000001,
      "clave": false
     }
    ]
   }
  ],
- "duracion": 85.91,
- "conVoz": false
+ "duracion": 96.05408500000001,
+ "conVoz": true
 }
