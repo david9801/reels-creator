@@ -95,6 +95,13 @@ def build_body(arm, look):
         add("spine", L.box("pocket", (0.22, 0.03, 0.08), L.mat("top2_" + look["id"], look["top2"]), loc=(0, -0.17, 0.98)))
         stripe = L.mat("top2_" + look["id"], look["top2"])
         add("chest", L.box("logo", (0.11, 0.02, 0.06), stripe, loc=(0, -0.155, 1.2)))
+    if look.get("drawstrings"):
+        ds = L.mat("strings_" + look["id"], look["drawstrings"])
+        for s_, x in (("L", 1), ("R", -1)):
+            add("chest", L.cyl(f"string_{s_}", 0.011, 0.011, 0.2, ds, loc=(0.05 * x, -0.165, 1.2), verts=6))
+    if look.get("chest_logo"):
+        add("chest", L.box("chest_logo", (0.06, 0.02, 0.06), L.mat("logo_" + look["id"], look["chest_logo"]),
+                           loc=(-0.09, -0.16, 1.24), rot=(0, 0, 0)))
     add("neck", L.cyl("neck", 0.06, 0.06, 0.12, skin, loc=(0, 0, 1.4), verts=8))
     if look.get("necklace"):
         add("neck", L.torus("necklace", 0.085, 0.012, L.mat("gold", "#e2b33c", rough=0.35, metal=0.6), loc=(0, -0.01, 1.37), rot=(10, 0, 0), major=10, minor=4))
@@ -121,7 +128,7 @@ def build_body(arm, look):
     add("head", L.ico("nose", 0.045, skin, loc=(0, -0.255, hz - 0.03), scale=(0.9, 0.8, 1.1)))
     for s, x in (("L", 1), ("R", -1)):
         add("head", L.ico(f"ear_{s}", 0.055, skin, loc=(0.262 * x, 0, hz), scale=(0.5, 0.8, 1)))
-        brow = L.box(f"brow_{s}", (0.085, 0.02, 0.022), brow_m, loc=(0.085 * x, -0.243, hz + 0.105),
+        brow = L.box(f"brow_{s}", (0.085, 0.02, look.get("brow_h", 0.022)), brow_m, loc=(0.085 * x, -0.243, hz + 0.105),
                      rot=(0, look.get("brow_tilt", 8) * x, 0))
         add("head", brow)
         if look.get("earrings"):
@@ -151,7 +158,25 @@ def build_body(arm, look):
             add("head", L.torus(f"lens_{s}", 0.055, 0.011, gm, loc=(0.07 * x, -0.17, hz + 0.24), rot=(55, 0, 0), major=10, minor=4))
         add("head", L.box("bridge", (0.04, 0.012, 0.012), gm, loc=(0, -0.185, hz + 0.255), rot=(55, 0, 0)))
     if look.get("mustache"):
-        add("head", L.box("mustache", (0.13, 0.04, 0.035), hair, loc=(0, -0.255, hz - 0.075), bevel=0.012))
+        mw, mh = look.get("mustache_size", (0.13, 0.035))
+        add("head", L.box("mustache", (mw, 0.04, mh), brow_m, loc=(0, -0.255, hz - 0.075), bevel=min(0.012, mh / 3)))
+    if look.get("beard"):
+        bm_ = L.mat("beard_" + look["id"], look["beard"])
+        # barba: mandíbula y mejillas detrás del plano de la boca, para que la boca se vea
+        add("head", L.ico("beard_jaw", 1.0, bm_, loc=(0, -0.1, hz - 0.15), scale=(0.25, 0.17, 0.13), subdiv=2))
+        add("head", L.ico("beard_chin", 0.07, bm_, loc=(0, -0.215, hz - 0.205), scale=(1.3, 0.7, 0.9), subdiv=1))
+        for s_, x in (("L", 1), ("R", -1)):
+            add("head", L.box(f"beard_cheek_{s_}", (0.05, 0.12, 0.13), bm_, loc=(0.225 * x, -0.07, hz - 0.07), bevel=0.02))
+    if look.get("sunglasses"):
+        fr = L.mat("sg_frame_" + look["id"], look["sunglasses"], rough=0.35)
+        lens = L.mat("sg_lens", "#1b1716", rough=0.08, metal=0.2)
+        for s_, x in (("L", 1), ("R", -1)):
+            add("head", L.uvs(f"sg_lens_{s_}", 1.0, lens, loc=(0.09 * x, -0.27, hz + 0.025), scale=(0.078, 0.014, 0.052), seg=12, rings=6))
+            add("head", L.torus(f"sg_rim_{s_}", 0.06, 0.01, fr, loc=(0.09 * x, -0.272, hz + 0.025), rot=(90, 0, 0), major=12, minor=4, scale=(1.3, 0.88, 1)))
+            add("head", L.box(f"sg_arm_{s_}", (0.012, 0.2, 0.014), fr, loc=(0.228 * x, -0.14, hz + 0.04)))
+        add("head", L.box("sg_bridge", (0.04, 0.012, 0.012), fr, loc=(0, -0.272, hz + 0.045)))
+    if look.get("earbud"):
+        add("head", L.ico("earbud", 0.022, L.mat("earbud", look["earbud"], rough=0.3), loc=(-0.27, -0.03, hz - 0.01), subdiv=1))
 
     # pelo
     hs = look["hair_style"]
@@ -165,6 +190,21 @@ def build_body(arm, look):
         for i, (x, y, z, r) in enumerate([(-0.15, -0.16, 0.2, 0.1), (0.0, -0.19, 0.22, 0.11), (0.15, -0.15, 0.2, 0.1),
                                           (0.08, -0.05, 0.3, 0.1), (-0.09, 0.02, 0.29, 0.1), (0.0, 0.15, 0.22, 0.12)]):
             add("head", L.ico(f"tuft{i}", r, hair, loc=(x, y, hz + z), subdiv=1, rot=(i * 25, i * 40, i * 13)))
+    elif hs == "fringe":
+        # corte corto con flequillo recto (tipo cazo)
+        add("head", L.ico("hair_cap", 0.285, hair, loc=(0, 0.03, hz + 0.08), scale=(1.03, 1.0, 0.86), subdiv=2))
+        add("head", L.box("hair_fringe", (0.42, 0.14, 0.085), hair, loc=(0, -0.18, hz + 0.15), rot=(-8, 0, 0), bevel=0.025))
+        for s_, x in (("L", 1), ("R", -1)):
+            add("head", L.box(f"hair_side_{s_}", (0.05, 0.2, 0.13), hair, loc=(0.255 * x, -0.02, hz + 0.08), bevel=0.02))
+    elif hs == "curly":
+        # rizos con volumen arriba, laterales cortos
+        add("head", L.ico("hair_cap", 0.282, hair, loc=(0, 0.04, hz + 0.05), scale=(1.03, 1.0, 0.85), subdiv=1))
+        rizos = [(-0.17, -0.13, 0.22), (-0.06, -0.19, 0.25), (0.06, -0.19, 0.25), (0.17, -0.13, 0.22),
+                 (-0.2, -0.02, 0.27), (-0.08, -0.06, 0.34), (0.06, -0.07, 0.35), (0.19, -0.02, 0.28),
+                 (-0.13, 0.08, 0.32), (0.0, 0.05, 0.38), (0.13, 0.08, 0.32), (0.0, 0.17, 0.26),
+                 (-0.16, 0.15, 0.2), (0.16, 0.15, 0.2), (0.02, -0.2, 0.17)]
+        for i, (x, y, z) in enumerate(rizos):
+            add("head", L.ico(f"curl{i}", 0.085 + 0.012 * (i % 3), hair, loc=(x, y, hz + z), subdiv=1, rot=(i * 31, i * 17, i * 47)))
     elif hs == "short":
         add("head", L.ico("hair_cap", 0.28, hair, loc=(0, 0.04, hz + 0.07), scale=(1.03, 1.0, 0.85), subdiv=1))
 
@@ -336,6 +376,14 @@ LOOKS = {
                   earrings=True, necklace=True, brow_tilt=-10, skirt=True),
     "hijo": dict(id="hijo", skin="#d9a27c", top="#5f8f3e", top2="#e8e2cf", bottom="#45577a", shoe="#ece6da", shoe_sole=True,
                  hair="#20202a", hair_style="messy", hood=True, headphones="#ef5b3a", brow_tilt=12),
+    # amigo latero: flequillo, bigote fino, gafas de sol ovaladas, sudadera gris
+    "alex": dict(id="alex", skin="#e6b896", top="#a9a9ab", top2="#9a9a9c", bottom="#2d3442", shoe="#f1efe8", shoe_sole=True,
+                 hair="#3a2a20", brow="#2b2019", hair_style="fringe", hood=True, drawstrings="#e9e9ea",
+                 sunglasses="#6b3a24", mustache=True, mustache_size=(0.11, 0.018), earbud="#f4f4f6", brow_tilt=-6),
+    # tú: rizos con volumen, barba, cejas gruesas, camiseta blanca
+    "david": dict(id="david", skin="#e2ab88", top="#f3f4f1", bottom="#3b4a66", shoe="#2b2b30", hair="#5a3c25",
+                  brow="#2a1d15", brow_h=0.032, beard="#3f2a1c", hair_style="curly", long_sleeves=False,
+                  chest_logo="#2c3550", brow_tilt=4),
 }
 
 

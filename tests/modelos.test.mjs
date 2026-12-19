@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {leerGlb, nombreThree} from '../scripts/lib/glb.mjs';
 
 const MODELOS = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'video', 'public', 'models');
-const PERSONAJES = ['madre', 'hijo'];
+const PERSONAJES = ['madre', 'hijo', 'alex', 'david'];
 const CLIPS = ['idle', 'talk', 'talk_both', 'point', 'hands_hips', 'shrug', 'phone', 'sit', 'sit_phone', 'sit_talk',
   'sit_eat', 'walk', 'walk_carry', 'carry', 'facepalm', 'arms_crossed'];
 // Nodos que Escena3D busca por nombre (ya pasados por el saneado de three.js)
@@ -42,7 +42,7 @@ for (const p of PERSONAJES) {
   });
 }
 
-for (const m of ['piso', 'cocina', 'taper', 'nevera', 'movil', 'caja', 'nota']) {
+for (const m of ['piso', 'cocina', 'taper', 'nevera', 'movil', 'caja', 'nota', 'lata', 'patatas', 'regalo']) {
   test(`${m}.glb existe y no trae animaciones`, () => {
     const g = leerGlb(path.join(MODELOS, `${m}.glb`));
     assert.ok(g.meshes.length > 0);

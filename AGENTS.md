@@ -72,7 +72,7 @@ Copia `episodios/tumadre-001-has-comido/guion.json` como plantilla.
 - **Cada línea:** `quien` (del `reparto`), `texto`, `clave` (palabra del texto que sale en la caja roja),
   `escena`, `plano` (`general`, el id de un actor de la escena para primer plano, o `nota`) y, si cambia el
   día o el sitio, `rotulo` (banner rojo superior). La primera línea siempre lleva rótulo.
-- **Cada escena:** `decorado` (`piso`, `cocina`), `luz` (`dia`, `noche`), `actores` con `pos` [x, y, z]
+- **Cada escena:** `decorado` (`piso`, `cocina`), `luz` (`dia`, `tarde` con lámparas, `noche` a oscuras), `actores` con `pos` [x, y, z]
   (y = 0.16 para sentar en el sofá), `giro` en grados, `clip` en reposo, `clipHabla` cuando habla y
   `entra` para entrar caminando; `props` en el suelo, cayendo (`cae`, `desdeLinea`) o en la mano de un
   actor (`actor`, `hueso`: `handR`, `handL`, `root`).

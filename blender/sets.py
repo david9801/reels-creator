@@ -1,7 +1,7 @@
 """Decorados y atrezo low-poly. Uso: python blender/sets.py <carpeta_salida>
 
 Decorados: piso (el piso de «tú»: salón con sofá y puerta), cocina (la cocina de la madre).
-Atrezo: un GLB por objeto (taper, nevera, movil, caja, nota).
+Atrezo: un GLB por objeto (taper, nevera, movil, caja, nota, lata, patatas, regalo).
 El suelo de cada decorado está en z=0 y la zona de actuación es alrededor del origen, mirando hacia -Y.
 """
 import os
@@ -219,6 +219,30 @@ def build_props(out):
     for i in range(3):
         box("line", (0.12 - i * 0.02, 0.003, 0.006), mat("ink", "#3b3bb0"), loc=(-i * 0.01, -0.002, 0.03 - i * 0.025))
     export(os.path.join(out, "nota.glb"))
+
+    # lata de conserva gourmet: rectangular, dorada, con faja de papel
+    lib.reset()
+    box("can_body", (0.12, 0.08, 0.03), mat("can", "#d8b04a", rough=0.3, metal=0.7), loc=(0, 0, 0.015), bevel=0.012)
+    box("can_band", (0.124, 0.084, 0.018), mat("can_band", "#b3242c"), loc=(0, 0, 0.015))
+    box("can_label", (0.05, 0.002, 0.012), mat("can_label", "#f3e7c4"), loc=(0, -0.043, 0.015))
+    torus("can_ring", 0.012, 0.003, mat("can", "#d8b04a"), loc=(0.04, 0, 0.032), major=8, minor=3)
+    export(os.path.join(out, "lata.glb"))
+
+    # bolsa de patatas fritas
+    lib.reset()
+    box("chips_bag", (0.2, 0.08, 0.26), mat("chips", "#f2c230", rough=0.4), loc=(0, 0, 0.13), bevel=0.03)
+    box("chips_band", (0.205, 0.085, 0.06), mat("chips_band", "#d2392b", rough=0.4), loc=(0, 0, 0.14))
+    export(os.path.join(out, "patatas.glb"))
+
+    # regalo pequeño con lazo
+    lib.reset()
+    box("gift", (0.18, 0.14, 0.08), mat("gift", "#2f7fc1", rough=0.5), loc=(0, 0, 0.04), bevel=0.006)
+    rib = mat("ribbon", "#f0c330", rough=0.4)
+    box("ribbon_x", (0.185, 0.025, 0.085), rib, loc=(0, 0, 0.04))
+    box("ribbon_y", (0.025, 0.145, 0.085), rib, loc=(0, 0, 0.04))
+    for s in (-1, 1):
+        torus("bow", 0.025, 0.008, rib, loc=(s * 0.022, 0, 0.09), rot=(90, 0, s * 30), major=8, minor=4)
+    export(os.path.join(out, "regalo.glb"))
 
 
 if __name__ == "__main__":
