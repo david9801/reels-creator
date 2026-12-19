@@ -6,9 +6,9 @@ import * as THREE from 'three';
 import {Episodio, PropEscena} from './tipos';
 import {aperturaBoca, indiceLinea, Tramo, tramoEscena, tramosActor} from './logica';
 
-const PERSONAJES = ['madre', 'hijo'];
+const PERSONAJES = ['madre', 'hijo', 'alex', 'david'];
 const DECORADOS = ['piso', 'cocina'];
-const ATREZO = ['taper', 'nevera', 'movil', 'caja', 'nota'];
+const ATREZO = ['taper', 'nevera', 'movil', 'caja', 'nota', 'lata', 'patatas', 'regalo'];
 const url = (m: string) => staticFile(`models/${m}.glb`);
 [...PERSONAJES, ...DECORADOS, ...ATREZO].forEach((m) => useGLTF.preload(url(m)));
 
@@ -214,7 +214,14 @@ export const Escena3D: React.FC<{ep: Episodio; t: number}> = ({ep, t}) => {
   return (
     <>
       <color attach="background" args={['#1c1b22']} />
-      {noche ? (
+      {esc.luz === 'tarde' ? (
+        <>
+          <hemisphereLight args={['#ffe3c4', '#5c4232', 1.05]} />
+          <directionalLight position={[2, 6, 6]} intensity={1.5} color="#ffd8a6" castShadow shadow-mapSize={[1024, 1024]}
+            shadow-camera-left={-7} shadow-camera-right={7} shadow-camera-top={7} shadow-camera-bottom={-7} shadow-bias={-0.0008} />
+          <pointLight position={[-1.9, 1.6, -2.4]} intensity={4} distance={5} decay={1.2} color="#ffc07a" />
+        </>
+      ) : noche ? (
         <>
           <hemisphereLight args={['#7d8fc8', '#2a2a3a', 1.0]} />
           <directionalLight position={[-3, 5, 4]} intensity={0.6} color="#9fb3ff" />

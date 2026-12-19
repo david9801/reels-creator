@@ -23,7 +23,7 @@ export type PropEscena = {
 
 export type Escena = {
   decorado: string;
-  luz?: 'dia' | 'noche';
+  luz?: 'dia' | 'tarde' | 'noche'; // tarde: interior con lámparas encendidas
   actores: ActorEscena[];
   props?: PropEscena[];
 };

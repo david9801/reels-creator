@@ -38,7 +38,7 @@ export function validarGuion(guion, modelosDir) {
   for (const [nombre, esc] of Object.entries(guion.escenas)) {
     const donde = `escenas.${nombre}`;
     if (!glb(esc.decorado ?? '')) err(`${donde}: no existe el decorado "${esc.decorado}"`);
-    if (esc.luz && !['dia', 'noche'].includes(esc.luz)) err(`${donde}: luz "${esc.luz}" no válida`);
+    if (esc.luz && !['dia', 'tarde', 'noche'].includes(esc.luz)) err(`${donde}: luz "${esc.luz}" no válida`);
     const ids = new Set();
     for (const a of esc.actores ?? []) {
       if (!guion.reparto[a.id]) err(`${donde}: el actor "${a.id}" no está en el reparto`);

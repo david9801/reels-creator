@@ -1,0 +1,1941 @@
+{
+ "id": "tuhijo-001-amigo-latero",
+ "cuenta": "tuhijo.dice",
+ "titulo": "El amigo latero",
+ "caption": "Seis piezas. Grandes. 🥫 #tuhijodice #amigos #latas",
+ "reparto": {
+  "narrador": {
+   "voz": "narrador"
+  },
+  "alex": {
+   "modelo": "alex",
+   "voz": "alex"
+  },
+  "david": {
+   "modelo": "david",
+   "voz": "tu"
+  }
+ },
+ "escenas": {
+  "salon": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.5,
+      0.16,
+      -2.37
+     ],
+     "giro": -12,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.55,
+      0,
+      -0.45
+     ],
+     "giro": 28,
+     "clip": "idle",
+     "clipHabla": "talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "patatas",
+     "pos": [
+      0.15,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      -15,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "desdeLinea": 4
+    }
+   ]
+  },
+  "despensa": {
+   "decorado": "cocina",
+   "luz": "dia",
+   "actores": [
+    {
+     "id": "alex",
+     "pos": [
+      0.35,
+      0,
+      -2
+     ],
+     "giro": -15,
+     "clip": "idle",
+     "clipHabla": "talk_both"
+    },
+    {
+     "id": "david",
+     "pos": [
+      -0.75,
+      0,
+      -1.1
+     ],
+     "giro": 35,
+     "clip": "arms_crossed",
+     "clipHabla": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      -0.5,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      10,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      -0.3,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      -8,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      0.9,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      5,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      1.1,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      -12,
+      0
+     ]
+    }
+   ]
+  },
+  "foto": {
+   "decorado": "cocina",
+   "luz": "dia",
+   "actores": [
+    {
+     "id": "alex",
+     "pos": [
+      0.1,
+      0,
+      -2.05
+     ],
+     "giro": 0,
+     "clip": "phone",
+     "clipHabla": "phone"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "movil",
+     "actor": "alex",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.07,
+      -0.02
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      0.1,
+      0.94,
+      -2.8
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "cumple": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.55,
+      0,
+      -0.4
+     ],
+     "giro": -35,
+     "clip": "idle",
+     "clipHabla": "talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.55,
+      0,
+      -0.3
+     ],
+     "giro": 35,
+     "clip": "idle",
+     "clipHabla": "talk_both",
+     "entra": {
+      "desde": [
+       -3.8,
+       -0.3
+      ],
+      "seg": 2.2,
+      "clip": "walk_carry"
+     }
+    }
+   ],
+   "props": [
+    {
+     "modelo": "regalo",
+     "actor": "alex",
+     "hueso": "root",
+     "pos": [
+      0,
+      0.95,
+      0.3
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "hastaSeg": 2.2
+    },
+    {
+     "modelo": "regalo",
+     "actor": "david",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.05,
+      -0.05
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "desdeSeg": 2.2
+    },
+    {
+     "modelo": "lata",
+     "actor": "david",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "desdeLinea": 24
+    }
+   ]
+  },
+  "espera": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": -6,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": 6,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "pos": [
+      0,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "regalo",
+     "pos": [
+      0.5,
+      0.45,
+      -1.1
+     ],
+     "giro": [
+      0,
+      20,
+      0
+     ]
+    }
+   ]
+  },
+  "final": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": -6,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": 10,
+     "clip": "sit_eat",
+     "clipHabla": "sit_talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "regalo",
+     "pos": [
+      0.5,
+      0.45,
+      -1.1
+     ],
+     "giro": [
+      0,
+      20,
+      0
+     ]
+    }
+   ]
+  },
+  "pan": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.55,
+      0,
+      -0.4
+     ],
+     "giro": -35,
+     "clip": "idle",
+     "clipHabla": "shrug"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.55,
+      0,
+      -0.3
+     ],
+     "giro": 35,
+     "clip": "facepalm",
+     "clipHabla": "talk_both"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "Todos tenemos un amigo latero.",
+   "clave": "latero",
+   "escena": "salon",
+   "plano": "general",
+   "rotulo": "SÁBADO, 21:00",
+   "audio": null,
+   "inicio": 0.35,
+   "fin": 2.89,
+   "palabras": [
+    {
+     "texto": "Todos",
+     "inicio": 0.35,
+     "fin": 0.77,
+     "clave": false
+    },
+    {
+     "texto": "tenemos",
+     "inicio": 0.8,
+     "fin": 1.38,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 1.4100000000000001,
+     "fin": 1.67,
+     "clave": false
+    },
+    {
+     "texto": "amigo",
+     "inicio": 1.7000000000000002,
+     "fin": 2.2800000000000002,
+     "clave": false
+    },
+    {
+     "texto": "latero.",
+     "inicio": 2.31,
+     "fin": 2.89,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Tú pones patatas fritas. De bolsa.",
+   "clave": "bolsa",
+   "escena": "salon",
+   "plano": "david",
+   "audio": null,
+   "inicio": 3.1700000000000004,
+   "fin": 5.870000000000001,
+   "palabras": [
+    {
+     "texto": "Tú",
+     "inicio": 3.1700000000000004,
+     "fin": 3.4300000000000006,
+     "clave": false
+    },
+    {
+     "texto": "pones",
+     "inicio": 3.4600000000000004,
+     "fin": 3.8800000000000003,
+     "clave": false
+    },
+    {
+     "texto": "patatas",
+     "inicio": 3.9100000000000006,
+     "fin": 4.49,
+     "clave": false
+    },
+    {
+     "texto": "fritas.",
+     "inicio": 4.5200000000000005,
+     "fin": 4.94,
+     "clave": false
+    },
+    {
+     "texto": "De",
+     "inicio": 5.16,
+     "fin": 5.42,
+     "clave": false
+    },
+    {
+     "texto": "bolsa.",
+     "inicio": 5.450000000000001,
+     "fin": 5.870000000000001,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "¿Esto es lo que hay?",
+   "clave": "esto",
+   "escena": "salon",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 6.15,
+   "fin": 7.73,
+   "palabras": [
+    {
+     "texto": "¿Esto",
+     "inicio": 6.15,
+     "fin": 6.57,
+     "clave": true
+    },
+    {
+     "texto": "es",
+     "inicio": 6.6000000000000005,
+     "fin": 6.86,
+     "clave": false
+    },
+    {
+     "texto": "lo",
+     "inicio": 6.890000000000001,
+     "fin": 7.15,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 7.180000000000001,
+     "fin": 7.44,
+     "clave": false
+    },
+    {
+     "texto": "hay?",
+     "inicio": 7.470000000000001,
+     "fin": 7.73,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Tranquilo, he traído algo.",
+   "clave": "traído",
+   "escena": "salon",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 8.010000000000002,
+   "fin": 9.970000000000002,
+   "palabras": [
+    {
+     "texto": "Tranquilo,",
+     "inicio": 8.010000000000002,
+     "fin": 8.590000000000002,
+     "clave": false
+    },
+    {
+     "texto": "he",
+     "inicio": 8.810000000000002,
+     "fin": 9.070000000000002,
+     "clave": false
+    },
+    {
+     "texto": "traído",
+     "inicio": 9.100000000000001,
+     "fin": 9.520000000000001,
+     "clave": true
+    },
+    {
+     "texto": "algo.",
+     "inicio": 9.55,
+     "fin": 9.970000000000002,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Saca una lata. Pequeña. Dorada.",
+   "clave": "lata",
+   "escena": "salon",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 10.250000000000002,
+   "fin": 13.170000000000002,
+   "palabras": [
+    {
+     "texto": "Saca",
+     "inicio": 10.250000000000002,
+     "fin": 10.670000000000002,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 10.700000000000001,
+     "fin": 11.120000000000001,
+     "clave": false
+    },
+    {
+     "texto": "lata.",
+     "inicio": 11.150000000000002,
+     "fin": 11.570000000000002,
+     "clave": true
+    },
+    {
+     "texto": "Pequeña.",
+     "inicio": 11.790000000000003,
+     "fin": 12.370000000000001,
+     "clave": false
+    },
+    {
+     "texto": "Dorada.",
+     "inicio": 12.590000000000002,
+     "fin": 13.170000000000002,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Mejillones en escabeche. De la ría.",
+   "clave": "mejillones",
+   "escena": "salon",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 13.450000000000003,
+   "fin": 16.310000000000002,
+   "palabras": [
+    {
+     "texto": "Mejillones",
+     "inicio": 13.450000000000003,
+     "fin": 14.190000000000003,
+     "clave": true
+    },
+    {
+     "texto": "en",
+     "inicio": 14.220000000000002,
+     "fin": 14.480000000000002,
+     "clave": false
+    },
+    {
+     "texto": "escabeche.",
+     "inicio": 14.510000000000003,
+     "fin": 15.250000000000004,
+     "clave": false
+    },
+    {
+     "texto": "De",
+     "inicio": 15.470000000000002,
+     "fin": 15.730000000000004,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 15.760000000000003,
+     "fin": 16.020000000000003,
+     "clave": false
+    },
+    {
+     "texto": "ría.",
+     "inicio": 16.050000000000004,
+     "fin": 16.310000000000002,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Seis piezas. Grandes.",
+   "clave": "seis",
+   "escena": "salon",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 16.590000000000003,
+   "fin": 17.940000000000005,
+   "palabras": [
+    {
+     "texto": "Seis",
+     "inicio": 16.590000000000003,
+     "fin": 16.850000000000005,
+     "clave": true
+    },
+    {
+     "texto": "piezas.",
+     "inicio": 16.880000000000003,
+     "fin": 17.300000000000004,
+     "clave": false
+    },
+    {
+     "texto": "Grandes.",
+     "inicio": 17.520000000000003,
+     "fin": 17.940000000000005,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Te la enseña como si fuera un Rolex.",
+   "clave": "Rolex",
+   "escena": "salon",
+   "plano": "general",
+   "audio": null,
+   "inicio": 18.220000000000002,
+   "fin": 21.310000000000002,
+   "palabras": [
+    {
+     "texto": "Te",
+     "inicio": 18.220000000000002,
+     "fin": 18.480000000000004,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 18.51,
+     "fin": 18.770000000000003,
+     "clave": false
+    },
+    {
+     "texto": "enseña",
+     "inicio": 18.800000000000004,
+     "fin": 19.380000000000003,
+     "clave": false
+    },
+    {
+     "texto": "como",
+     "inicio": 19.410000000000004,
+     "fin": 19.830000000000002,
+     "clave": false
+    },
+    {
+     "texto": "si",
+     "inicio": 19.860000000000003,
+     "fin": 20.12,
+     "clave": false
+    },
+    {
+     "texto": "fuera",
+     "inicio": 20.150000000000002,
+     "fin": 20.570000000000004,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 20.6,
+     "fin": 20.860000000000003,
+     "clave": false
+    },
+    {
+     "texto": "Rolex.",
+     "inicio": 20.890000000000004,
+     "fin": 21.310000000000002,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "david",
+   "texto": "Álex, son mejillones.",
+   "clave": "mejillones",
+   "escena": "salon",
+   "plano": "david",
+   "audio": null,
+   "inicio": 21.590000000000003,
+   "fin": 23.260000000000005,
+   "palabras": [
+    {
+     "texto": "Álex,",
+     "inicio": 21.590000000000003,
+     "fin": 22.010000000000005,
+     "clave": false
+    },
+    {
+     "texto": "son",
+     "inicio": 22.230000000000004,
+     "fin": 22.490000000000002,
+     "clave": false
+    },
+    {
+     "texto": "mejillones.",
+     "inicio": 22.520000000000003,
+     "fin": 23.260000000000005,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Son de Arousa, tío.",
+   "clave": "Arousa",
+   "escena": "salon",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 23.540000000000003,
+   "fin": 25.180000000000003,
+   "palabras": [
+    {
+     "texto": "Son",
+     "inicio": 23.540000000000003,
+     "fin": 23.800000000000004,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 23.830000000000002,
+     "fin": 24.090000000000003,
+     "clave": false
+    },
+    {
+     "texto": "Arousa,",
+     "inicio": 24.120000000000005,
+     "fin": 24.700000000000003,
+     "clave": true
+    },
+    {
+     "texto": "tío.",
+     "inicio": 24.92,
+     "fin": 25.180000000000003,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "El martes te invita a su casa.",
+   "clave": "casa",
+   "escena": "despensa",
+   "plano": "general",
+   "rotulo": "MARTES, 19:00",
+   "audio": null,
+   "inicio": 25.96,
+   "fin": 28.6,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 25.96,
+     "fin": 26.220000000000002,
+     "clave": false
+    },
+    {
+     "texto": "martes",
+     "inicio": 26.25,
+     "fin": 26.67,
+     "clave": false
+    },
+    {
+     "texto": "te",
+     "inicio": 26.7,
+     "fin": 26.96,
+     "clave": false
+    },
+    {
+     "texto": "invita",
+     "inicio": 26.990000000000002,
+     "fin": 27.57,
+     "clave": false
+    },
+    {
+     "texto": "a",
+     "inicio": 27.6,
+     "fin": 27.86,
+     "clave": false
+    },
+    {
+     "texto": "su",
+     "inicio": 27.89,
+     "fin": 28.150000000000002,
+     "clave": false
+    },
+    {
+     "texto": "casa.",
+     "inicio": 28.18,
+     "fin": 28.6,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Abre la despensa. Despacio.",
+   "clave": "despacio",
+   "escena": "despensa",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 28.880000000000003,
+   "fin": 31.000000000000004,
+   "palabras": [
+    {
+     "texto": "Abre",
+     "inicio": 28.880000000000003,
+     "fin": 29.300000000000004,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 29.330000000000002,
+     "fin": 29.590000000000003,
+     "clave": false
+    },
+    {
+     "texto": "despensa.",
+     "inicio": 29.62,
+     "fin": 30.200000000000003,
+     "clave": false
+    },
+    {
+     "texto": "Despacio.",
+     "inicio": 30.42,
+     "fin": 31.000000000000004,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Ventresca de bonito. Edición limitada.",
+   "clave": "limitada",
+   "escena": "despensa",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 31.28,
+   "fin": 34.33,
+   "palabras": [
+    {
+     "texto": "Ventresca",
+     "inicio": 31.28,
+     "fin": 31.86,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 31.89,
+     "fin": 32.15,
+     "clave": false
+    },
+    {
+     "texto": "bonito.",
+     "inicio": 32.18,
+     "fin": 32.76,
+     "clave": false
+    },
+    {
+     "texto": "Edición",
+     "inicio": 32.980000000000004,
+     "fin": 33.56,
+     "clave": false
+    },
+    {
+     "texto": "limitada.",
+     "inicio": 33.59,
+     "fin": 34.33,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Catorce euros.",
+   "clave": "catorce",
+   "escena": "despensa",
+   "plano": "david",
+   "audio": null,
+   "inicio": 34.61,
+   "fin": 35.64,
+   "palabras": [
+    {
+     "texto": "Catorce",
+     "inicio": 34.61,
+     "fin": 35.19,
+     "clave": true
+    },
+    {
+     "texto": "euros.",
+     "inicio": 35.22,
+     "fin": 35.64,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "La lata. No el kilo.",
+   "clave": "kilo",
+   "escena": "despensa",
+   "plano": "general",
+   "audio": null,
+   "inicio": 35.92,
+   "fin": 37.85,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 35.92,
+     "fin": 36.18,
+     "clave": false
+    },
+    {
+     "texto": "lata.",
+     "inicio": 36.21,
+     "fin": 36.63,
+     "clave": false
+    },
+    {
+     "texto": "No",
+     "inicio": 36.85,
+     "fin": 37.11,
+     "clave": false
+    },
+    {
+     "texto": "el",
+     "inicio": 37.14,
+     "fin": 37.4,
+     "clave": false
+    },
+    {
+     "texto": "kilo.",
+     "inicio": 37.43,
+     "fin": 37.85,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Es una inversión.",
+   "clave": "inversión",
+   "escena": "despensa",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 38.13,
+   "fin": 39.45,
+   "palabras": [
+    {
+     "texto": "Es",
+     "inicio": 38.13,
+     "fin": 38.39,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 38.42,
+     "fin": 38.84,
+     "clave": false
+    },
+    {
+     "texto": "inversión.",
+     "inicio": 38.870000000000005,
+     "fin": 39.45,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "david",
+   "texto": "¿En qué?",
+   "clave": "qué",
+   "escena": "despensa",
+   "plano": "david",
+   "audio": null,
+   "inicio": 39.730000000000004,
+   "fin": 40.28,
+   "palabras": [
+    {
+     "texto": "¿En",
+     "inicio": 39.730000000000004,
+     "fin": 39.99,
+     "clave": false
+    },
+    {
+     "texto": "qué?",
+     "inicio": 40.02,
+     "fin": 40.28,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "En calidad de vida.",
+   "clave": "vida",
+   "escena": "despensa",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 40.56,
+   "fin": 42.17,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 40.56,
+     "fin": 40.82,
+     "clave": false
+    },
+    {
+     "texto": "calidad",
+     "inicio": 40.85,
+     "fin": 41.43,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 41.46,
+     "fin": 41.72,
+     "clave": false
+    },
+    {
+     "texto": "vida.",
+     "inicio": 41.75,
+     "fin": 42.17,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Antes de abrirla, le hace una foto.",
+   "clave": "foto",
+   "escena": "foto",
+   "plano": "general",
+   "audio": null,
+   "inicio": 42.45,
+   "fin": 45.6,
+   "palabras": [
+    {
+     "texto": "Antes",
+     "inicio": 42.45,
+     "fin": 42.870000000000005,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 42.900000000000006,
+     "fin": 43.160000000000004,
+     "clave": false
+    },
+    {
+     "texto": "abrirla,",
+     "inicio": 43.190000000000005,
+     "fin": 43.77,
+     "clave": false
+    },
+    {
+     "texto": "le",
+     "inicio": 43.99,
+     "fin": 44.25,
+     "clave": false
+    },
+    {
+     "texto": "hace",
+     "inicio": 44.28,
+     "fin": 44.7,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 44.730000000000004,
+     "fin": 45.150000000000006,
+     "clave": false
+    },
+    {
+     "texto": "foto.",
+     "inicio": 45.18000000000001,
+     "fin": 45.6,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Con luz natural.",
+   "clave": "natural",
+   "escena": "foto",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 45.88,
+   "fin": 47.040000000000006,
+   "palabras": [
+    {
+     "texto": "Con",
+     "inicio": 45.88,
+     "fin": 46.14,
+     "clave": false
+    },
+    {
+     "texto": "luz",
+     "inicio": 46.17,
+     "fin": 46.43,
+     "clave": false
+    },
+    {
+     "texto": "natural.",
+     "inicio": 46.46,
+     "fin": 47.040000000000006,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y la sube con un hashtag.",
+   "clave": "hashtag",
+   "escena": "foto",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 47.32,
+   "fin": 49.35,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 47.32,
+     "fin": 47.58,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 47.61,
+     "fin": 47.87,
+     "clave": false
+    },
+    {
+     "texto": "sube",
+     "inicio": 47.9,
+     "fin": 48.32,
+     "clave": false
+    },
+    {
+     "texto": "con",
+     "inicio": 48.35,
+     "fin": 48.61,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 48.64,
+     "fin": 48.9,
+     "clave": false
+    },
+    {
+     "texto": "hashtag.",
+     "inicio": 48.93,
+     "fin": 49.35,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Es tu cumpleaños.",
+   "clave": "cumpleaños",
+   "escena": "cumple",
+   "plano": "general",
+   "rotulo": "VIERNES · TU CUMPLE",
+   "audio": null,
+   "inicio": 50.13,
+   "fin": 51.290000000000006,
+   "palabras": [
+    {
+     "texto": "Es",
+     "inicio": 50.13,
+     "fin": 50.39,
+     "clave": false
+    },
+    {
+     "texto": "tu",
+     "inicio": 50.42,
+     "fin": 50.68,
+     "clave": false
+    },
+    {
+     "texto": "cumpleaños.",
+     "inicio": 50.71,
+     "fin": 51.290000000000006,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Llega con un regalo.",
+   "clave": "regalo",
+   "escena": "cumple",
+   "plano": "general",
+   "audio": null,
+   "inicio": 51.57,
+   "fin": 53.18,
+   "palabras": [
+    {
+     "texto": "Llega",
+     "inicio": 51.57,
+     "fin": 51.99,
+     "clave": false
+    },
+    {
+     "texto": "con",
+     "inicio": 52.02,
+     "fin": 52.28,
+     "clave": false
+    },
+    {
+     "texto": "un",
+     "inicio": 52.31,
+     "fin": 52.57,
+     "clave": false
+    },
+    {
+     "texto": "regalo.",
+     "inicio": 52.6,
+     "fin": 53.18,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Ábrelo con cuidado.",
+   "clave": "cuidado",
+   "escena": "cumple",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 53.46,
+   "fin": 54.94,
+   "palabras": [
+    {
+     "texto": "Ábrelo",
+     "inicio": 53.46,
+     "fin": 54.04,
+     "clave": false
+    },
+    {
+     "texto": "con",
+     "inicio": 54.07,
+     "fin": 54.33,
+     "clave": false
+    },
+    {
+     "texto": "cuidado.",
+     "inicio": 54.36,
+     "fin": 54.94,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Son anchoas del Cantábrico.",
+   "clave": "anchoas",
+   "escena": "cumple",
+   "plano": "david",
+   "audio": null,
+   "inicio": 55.22,
+   "fin": 56.99,
+   "palabras": [
+    {
+     "texto": "Son",
+     "inicio": 55.22,
+     "fin": 55.48,
+     "clave": false
+    },
+    {
+     "texto": "anchoas",
+     "inicio": 55.51,
+     "fin": 55.93,
+     "clave": true
+    },
+    {
+     "texto": "del",
+     "inicio": 55.96,
+     "fin": 56.22,
+     "clave": false
+    },
+    {
+     "texto": "Cantábrico.",
+     "inicio": 56.25,
+     "fin": 56.99,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Una lata.",
+   "clave": "una",
+   "escena": "cumple",
+   "plano": "david",
+   "audio": null,
+   "inicio": 57.269999999999996,
+   "fin": 58.13999999999999,
+   "palabras": [
+    {
+     "texto": "Una",
+     "inicio": 57.269999999999996,
+     "fin": 57.69,
+     "clave": true
+    },
+    {
+     "texto": "lata.",
+     "inicio": 57.72,
+     "fin": 58.13999999999999,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Doble cero. Cien por cien.",
+   "clave": "cero",
+   "escena": "cumple",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 58.419999999999995,
+   "fin": 60.349999999999994,
+   "palabras": [
+    {
+     "texto": "Doble",
+     "inicio": 58.419999999999995,
+     "fin": 58.839999999999996,
+     "clave": false
+    },
+    {
+     "texto": "cero.",
+     "inicio": 58.87,
+     "fin": 59.28999999999999,
+     "clave": true
+    },
+    {
+     "texto": "Cien",
+     "inicio": 59.51,
+     "fin": 59.769999999999996,
+     "clave": false
+    },
+    {
+     "texto": "por",
+     "inicio": 59.8,
+     "fin": 60.059999999999995,
+     "clave": false
+    },
+    {
+     "texto": "cien.",
+     "inicio": 60.089999999999996,
+     "fin": 60.349999999999994,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "No se comen. Se degustan.",
+   "clave": "degustan",
+   "escena": "cumple",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 60.629999999999995,
+   "fin": 62.72,
+   "palabras": [
+    {
+     "texto": "No",
+     "inicio": 60.629999999999995,
+     "fin": 60.88999999999999,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 60.919999999999995,
+     "fin": 61.17999999999999,
+     "clave": false
+    },
+    {
+     "texto": "comen.",
+     "inicio": 61.209999999999994,
+     "fin": 61.629999999999995,
+     "clave": false
+    },
+    {
+     "texto": "Se",
+     "inicio": 61.849999999999994,
+     "fin": 62.10999999999999,
+     "clave": false
+    },
+    {
+     "texto": "degustan.",
+     "inicio": 62.13999999999999,
+     "fin": 62.72,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "david",
+   "texto": "Vale, pues las abro.",
+   "clave": "abro",
+   "escena": "cumple",
+   "plano": "david",
+   "audio": null,
+   "inicio": 62.99999999999999,
+   "fin": 64.63999999999999,
+   "palabras": [
+    {
+     "texto": "Vale,",
+     "inicio": 62.99999999999999,
+     "fin": 63.419999999999995,
+     "clave": false
+    },
+    {
+     "texto": "pues",
+     "inicio": 63.63999999999999,
+     "fin": 63.89999999999999,
+     "clave": false
+    },
+    {
+     "texto": "las",
+     "inicio": 63.92999999999999,
+     "fin": 64.19,
+     "clave": false
+    },
+    {
+     "texto": "abro.",
+     "inicio": 64.22,
+     "fin": 64.63999999999999,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "¡Quieto! Tienen que atemperar.",
+   "clave": "atemperar",
+   "escena": "cumple",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 64.91999999999999,
+   "fin": 67.03999999999999,
+   "palabras": [
+    {
+     "texto": "¡Quieto!",
+     "inicio": 64.91999999999999,
+     "fin": 65.33999999999999,
+     "clave": false
+    },
+    {
+     "texto": "Tienen",
+     "inicio": 65.55999999999999,
+     "fin": 65.97999999999999,
+     "clave": false
+    },
+    {
+     "texto": "que",
+     "inicio": 66.00999999999999,
+     "fin": 66.26999999999998,
+     "clave": false
+    },
+    {
+     "texto": "atemperar.",
+     "inicio": 66.29999999999998,
+     "fin": 67.03999999999999,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Veinte minutos mirando una lata.",
+   "clave": "veinte",
+   "escena": "espera",
+   "plano": "general",
+   "audio": null,
+   "inicio": 67.32,
+   "fin": 69.86,
+   "palabras": [
+    {
+     "texto": "Veinte",
+     "inicio": 67.32,
+     "fin": 67.74,
+     "clave": true
+    },
+    {
+     "texto": "minutos",
+     "inicio": 67.77,
+     "fin": 68.35,
+     "clave": false
+    },
+    {
+     "texto": "mirando",
+     "inicio": 68.38,
+     "fin": 68.96,
+     "clave": false
+    },
+    {
+     "texto": "una",
+     "inicio": 68.99,
+     "fin": 69.41,
+     "clave": false
+    },
+    {
+     "texto": "lata.",
+     "inicio": 69.44,
+     "fin": 69.86,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Al final la abre él.",
+   "clave": "él",
+   "escena": "final",
+   "plano": "general",
+   "rotulo": "MEDIANOCHE",
+   "audio": null,
+   "inicio": 70.63999999999999,
+   "fin": 72.37999999999998,
+   "palabras": [
+    {
+     "texto": "Al",
+     "inicio": 70.63999999999999,
+     "fin": 70.89999999999999,
+     "clave": false
+    },
+    {
+     "texto": "final",
+     "inicio": 70.92999999999999,
+     "fin": 71.34999999999998,
+     "clave": false
+    },
+    {
+     "texto": "la",
+     "inicio": 71.37999999999998,
+     "fin": 71.63999999999999,
+     "clave": false
+    },
+    {
+     "texto": "abre",
+     "inicio": 71.66999999999999,
+     "fin": 72.08999999999999,
+     "clave": false
+    },
+    {
+     "texto": "él.",
+     "inicio": 72.11999999999999,
+     "fin": 72.37999999999998,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Se come cinco de seis.",
+   "clave": "cinco",
+   "escena": "final",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 72.65999999999998,
+   "fin": 74.39999999999998,
+   "palabras": [
+    {
+     "texto": "Se",
+     "inicio": 72.65999999999998,
+     "fin": 72.91999999999999,
+     "clave": false
+    },
+    {
+     "texto": "come",
+     "inicio": 72.94999999999999,
+     "fin": 73.36999999999998,
+     "clave": false
+    },
+    {
+     "texto": "cinco",
+     "inicio": 73.39999999999998,
+     "fin": 73.81999999999998,
+     "clave": true
+    },
+    {
+     "texto": "de",
+     "inicio": 73.84999999999998,
+     "fin": 74.10999999999999,
+     "clave": false
+    },
+    {
+     "texto": "seis.",
+     "inicio": 74.13999999999999,
+     "fin": 74.39999999999998,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "La última es para ti.",
+   "clave": "ti",
+   "escena": "final",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 74.67999999999998,
+   "fin": 76.57999999999998,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 74.67999999999998,
+     "fin": 74.93999999999998,
+     "clave": false
+    },
+    {
+     "texto": "última",
+     "inicio": 74.96999999999998,
+     "fin": 75.54999999999998,
+     "clave": false
+    },
+    {
+     "texto": "es",
+     "inicio": 75.57999999999998,
+     "fin": 75.83999999999997,
+     "clave": false
+    },
+    {
+     "texto": "para",
+     "inicio": 75.86999999999998,
+     "fin": 76.28999999999998,
+     "clave": false
+    },
+    {
+     "texto": "ti.",
+     "inicio": 76.31999999999998,
+     "fin": 76.57999999999998,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Luego te pregunta si tienes pan bueno.",
+   "clave": "pan",
+   "escena": "final",
+   "plano": "general",
+   "audio": null,
+   "inicio": 76.85999999999999,
+   "fin": 79.65999999999998,
+   "palabras": [
+    {
+     "texto": "Luego",
+     "inicio": 76.85999999999999,
+     "fin": 77.27999999999999,
+     "clave": false
+    },
+    {
+     "texto": "te",
+     "inicio": 77.30999999999999,
+     "fin": 77.56999999999998,
+     "clave": false
+    },
+    {
+     "texto": "pregunta",
+     "inicio": 77.59999999999998,
+     "fin": 78.17999999999998,
+     "clave": false
+    },
+    {
+     "texto": "si",
+     "inicio": 78.20999999999998,
+     "fin": 78.46999999999998,
+     "clave": false
+    },
+    {
+     "texto": "tienes",
+     "inicio": 78.49999999999999,
+     "fin": 78.91999999999999,
+     "clave": false
+    },
+    {
+     "texto": "pan",
+     "inicio": 78.94999999999999,
+     "fin": 79.20999999999998,
+     "clave": true
+    },
+    {
+     "texto": "bueno.",
+     "inicio": 79.23999999999998,
+     "fin": 79.65999999999998,
+     "clave": false
+    }
+   ]
+  },
+  {
+   "quien": "david",
+   "texto": "Tengo pan de molde.",
+   "clave": "molde",
+   "escena": "pan",
+   "plano": "david",
+   "audio": null,
+   "inicio": 79.93999999999998,
+   "fin": 81.38999999999999,
+   "palabras": [
+    {
+     "texto": "Tengo",
+     "inicio": 79.93999999999998,
+     "fin": 80.35999999999999,
+     "clave": false
+    },
+    {
+     "texto": "pan",
+     "inicio": 80.38999999999999,
+     "fin": 80.64999999999998,
+     "clave": false
+    },
+    {
+     "texto": "de",
+     "inicio": 80.67999999999998,
+     "fin": 80.93999999999998,
+     "clave": false
+    },
+    {
+     "texto": "molde.",
+     "inicio": 80.96999999999998,
+     "fin": 81.38999999999999,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "alex",
+   "texto": "Así no se puede.",
+   "clave": "puede",
+   "escena": "pan",
+   "plano": "alex",
+   "audio": null,
+   "inicio": 81.66999999999999,
+   "fin": 83.11999999999999,
+   "palabras": [
+    {
+     "texto": "Así",
+     "inicio": 81.66999999999999,
+     "fin": 82.08999999999999,
+     "clave": false
+    },
+    {
+     "texto": "no",
+     "inicio": 82.11999999999999,
+     "fin": 82.37999999999998,
+     "clave": false
+    },
+    {
+     "texto": "se",
+     "inicio": 82.40999999999998,
+     "fin": 82.66999999999999,
+     "clave": false
+    },
+    {
+     "texto": "puede.",
+     "inicio": 82.69999999999999,
+     "fin": 83.11999999999999,
+     "clave": true
+    }
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Feliz cumpleaños.",
+   "clave": "feliz",
+   "escena": "pan",
+   "plano": "general",
+   "audio": null,
+   "inicio": 83.39999999999999,
+   "fin": 84.42999999999999,
+   "palabras": [
+    {
+     "texto": "Feliz",
+     "inicio": 83.39999999999999,
+     "fin": 83.82,
+     "clave": true
+    },
+    {
+     "texto": "cumpleaños.",
+     "inicio": 83.85,
+     "fin": 84.42999999999999,
+     "clave": false
+    }
+   ]
+  }
+ ],
+ "duracion": 85.91,
+ "conVoz": false
+}

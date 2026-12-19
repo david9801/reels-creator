@@ -1,0 +1,741 @@
+{
+ "id": "tuhijo-001-amigo-latero",
+ "cuenta": "tuhijo.dice",
+ "titulo": "El amigo latero",
+ "caption": "Seis piezas. Grandes. 🥫 #tuhijodice #amigos #latas",
+ "reparto": {
+  "narrador": {
+   "voz": "narrador"
+  },
+  "alex": {
+   "modelo": "alex",
+   "voz": "alex"
+  },
+  "david": {
+   "modelo": "david",
+   "voz": "tu"
+  }
+ },
+ "escenas": {
+  "salon": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.5,
+      0.16,
+      -2.37
+     ],
+     "giro": -12,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.55,
+      0,
+      -0.45
+     ],
+     "giro": 28,
+     "clip": "idle",
+     "clipHabla": "talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "patatas",
+     "pos": [
+      0.15,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      -15,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "desdeLinea": 4
+    }
+   ]
+  },
+  "despensa": {
+   "decorado": "cocina",
+   "luz": "dia",
+   "actores": [
+    {
+     "id": "alex",
+     "pos": [
+      0.35,
+      0,
+      -2.0
+     ],
+     "giro": -15,
+     "clip": "idle",
+     "clipHabla": "talk_both"
+    },
+    {
+     "id": "david",
+     "pos": [
+      -0.75,
+      0,
+      -1.1
+     ],
+     "giro": 35,
+     "clip": "arms_crossed",
+     "clipHabla": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      -0.5,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      10,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      -0.3,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      -8,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      0.9,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      5,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      1.1,
+      0.94,
+      -2.85
+     ],
+     "giro": [
+      0,
+      -12,
+      0
+     ]
+    }
+   ]
+  },
+  "foto": {
+   "decorado": "cocina",
+   "luz": "dia",
+   "actores": [
+    {
+     "id": "alex",
+     "pos": [
+      0.1,
+      0,
+      -2.05
+     ],
+     "giro": 0,
+     "clip": "phone",
+     "clipHabla": "phone"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "movil",
+     "actor": "alex",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.07,
+      -0.02
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "lata",
+     "pos": [
+      0.1,
+      0.94,
+      -2.8
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "cumple": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.55,
+      0,
+      -0.4
+     ],
+     "giro": -35,
+     "clip": "idle",
+     "clipHabla": "talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.55,
+      0,
+      -0.3
+     ],
+     "giro": 35,
+     "clip": "idle",
+     "clipHabla": "talk_both",
+     "entra": {
+      "desde": [
+       -3.8,
+       -0.3
+      ],
+      "seg": 2.2,
+      "clip": "walk_carry"
+     }
+    }
+   ],
+   "props": [
+    {
+     "modelo": "regalo",
+     "actor": "alex",
+     "hueso": "root",
+     "pos": [
+      0,
+      0.95,
+      0.3
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "hastaSeg": 2.2
+    },
+    {
+     "modelo": "regalo",
+     "actor": "david",
+     "hueso": "handR",
+     "pos": [
+      0,
+      0.05,
+      -0.05
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "desdeSeg": 2.2
+    },
+    {
+     "modelo": "lata",
+     "actor": "david",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ],
+     "desdeLinea": 24
+    }
+   ]
+  },
+  "espera": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": -6,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": 6,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "pos": [
+      0,
+      0.45,
+      -1.15
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "regalo",
+     "pos": [
+      0.5,
+      0.45,
+      -1.1
+     ],
+     "giro": [
+      0,
+      20,
+      0
+     ]
+    }
+   ]
+  },
+  "final": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": -6,
+     "clip": "sit",
+     "clipHabla": "sit_talk"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.45,
+      0.16,
+      -2.37
+     ],
+     "giro": 10,
+     "clip": "sit_eat",
+     "clipHabla": "sit_talk"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "modelo": "regalo",
+     "pos": [
+      0.5,
+      0.45,
+      -1.1
+     ],
+     "giro": [
+      0,
+      20,
+      0
+     ]
+    }
+   ]
+  },
+  "pan": {
+   "decorado": "piso",
+   "luz": "tarde",
+   "actores": [
+    {
+     "id": "david",
+     "pos": [
+      0.55,
+      0,
+      -0.4
+     ],
+     "giro": -35,
+     "clip": "idle",
+     "clipHabla": "shrug"
+    },
+    {
+     "id": "alex",
+     "pos": [
+      -0.55,
+      0,
+      -0.3
+     ],
+     "giro": 35,
+     "clip": "facepalm",
+     "clipHabla": "talk_both"
+    }
+   ],
+   "props": [
+    {
+     "modelo": "lata",
+     "actor": "alex",
+     "hueso": "handL",
+     "pos": [
+      0,
+      0.06,
+      -0.03
+     ],
+     "giro": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "Todos tenemos un amigo latero.",
+   "clave": "latero",
+   "escena": "salon",
+   "plano": "general",
+   "rotulo": "SÁBADO, 21:00"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Tú pones patatas fritas. De bolsa.",
+   "clave": "bolsa",
+   "escena": "salon",
+   "plano": "david"
+  },
+  {
+   "quien": "alex",
+   "texto": "¿Esto es lo que hay?",
+   "clave": "esto",
+   "escena": "salon",
+   "plano": "alex"
+  },
+  {
+   "quien": "alex",
+   "texto": "Tranquilo, he traído algo.",
+   "clave": "traído",
+   "escena": "salon",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Saca una lata. Pequeña. Dorada.",
+   "clave": "lata",
+   "escena": "salon",
+   "plano": "alex"
+  },
+  {
+   "quien": "alex",
+   "texto": "Mejillones en escabeche. De la ría.",
+   "clave": "mejillones",
+   "escena": "salon",
+   "plano": "alex"
+  },
+  {
+   "quien": "alex",
+   "texto": "Seis piezas. Grandes.",
+   "clave": "seis",
+   "escena": "salon",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Te la enseña como si fuera un Rolex.",
+   "clave": "Rolex",
+   "escena": "salon",
+   "plano": "general"
+  },
+  {
+   "quien": "david",
+   "texto": "Álex, son mejillones.",
+   "clave": "mejillones",
+   "escena": "salon",
+   "plano": "david"
+  },
+  {
+   "quien": "alex",
+   "texto": "Son de Arousa, tío.",
+   "clave": "Arousa",
+   "escena": "salon",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "El martes te invita a su casa.",
+   "clave": "casa",
+   "escena": "despensa",
+   "plano": "general",
+   "rotulo": "MARTES, 19:00"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Abre la despensa. Despacio.",
+   "clave": "despacio",
+   "escena": "despensa",
+   "plano": "alex"
+  },
+  {
+   "quien": "alex",
+   "texto": "Ventresca de bonito. Edición limitada.",
+   "clave": "limitada",
+   "escena": "despensa",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Catorce euros.",
+   "clave": "catorce",
+   "escena": "despensa",
+   "plano": "david"
+  },
+  {
+   "quien": "narrador",
+   "texto": "La lata. No el kilo.",
+   "clave": "kilo",
+   "escena": "despensa",
+   "plano": "general"
+  },
+  {
+   "quien": "alex",
+   "texto": "Es una inversión.",
+   "clave": "inversión",
+   "escena": "despensa",
+   "plano": "alex"
+  },
+  {
+   "quien": "david",
+   "texto": "¿En qué?",
+   "clave": "qué",
+   "escena": "despensa",
+   "plano": "david"
+  },
+  {
+   "quien": "alex",
+   "texto": "En calidad de vida.",
+   "clave": "vida",
+   "escena": "despensa",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Antes de abrirla, le hace una foto.",
+   "clave": "foto",
+   "escena": "foto",
+   "plano": "general"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Con luz natural.",
+   "clave": "natural",
+   "escena": "foto",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y la sube con un hashtag.",
+   "clave": "hashtag",
+   "escena": "foto",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Es tu cumpleaños.",
+   "clave": "cumpleaños",
+   "escena": "cumple",
+   "plano": "general",
+   "rotulo": "VIERNES · TU CUMPLE"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Llega con un regalo.",
+   "clave": "regalo",
+   "escena": "cumple",
+   "plano": "general"
+  },
+  {
+   "quien": "alex",
+   "texto": "Ábrelo con cuidado.",
+   "clave": "cuidado",
+   "escena": "cumple",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Son anchoas del Cantábrico.",
+   "clave": "anchoas",
+   "escena": "cumple",
+   "plano": "david"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Una lata.",
+   "clave": "una",
+   "escena": "cumple",
+   "plano": "david"
+  },
+  {
+   "quien": "alex",
+   "texto": "Doble cero. Cien por cien.",
+   "clave": "cero",
+   "escena": "cumple",
+   "plano": "alex"
+  },
+  {
+   "quien": "alex",
+   "texto": "No se comen. Se degustan.",
+   "clave": "degustan",
+   "escena": "cumple",
+   "plano": "alex"
+  },
+  {
+   "quien": "david",
+   "texto": "Vale, pues las abro.",
+   "clave": "abro",
+   "escena": "cumple",
+   "plano": "david"
+  },
+  {
+   "quien": "alex",
+   "texto": "¡Quieto! Tienen que atemperar.",
+   "clave": "atemperar",
+   "escena": "cumple",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Veinte minutos mirando una lata.",
+   "clave": "veinte",
+   "escena": "espera",
+   "plano": "general"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Al final la abre él.",
+   "clave": "él",
+   "escena": "final",
+   "plano": "general",
+   "rotulo": "MEDIANOCHE"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Se come cinco de seis.",
+   "clave": "cinco",
+   "escena": "final",
+   "plano": "alex"
+  },
+  {
+   "quien": "alex",
+   "texto": "La última es para ti.",
+   "clave": "ti",
+   "escena": "final",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Luego te pregunta si tienes pan bueno.",
+   "clave": "pan",
+   "escena": "final",
+   "plano": "general"
+  },
+  {
+   "quien": "david",
+   "texto": "Tengo pan de molde.",
+   "clave": "molde",
+   "escena": "pan",
+   "plano": "david"
+  },
+  {
+   "quien": "alex",
+   "texto": "Así no se puede.",
+   "clave": "puede",
+   "escena": "pan",
+   "plano": "alex"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Feliz cumpleaños.",
+   "clave": "feliz",
+   "escena": "pan",
+   "plano": "general"
+  }
+ ]
+}
